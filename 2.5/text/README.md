@@ -14,7 +14,7 @@ Each format has the same six files:
 | Format | Folder | Embedding (2.5) | Hard binding |
 | ------ | ------ | --------------- | ------------ |
 | Plain text | `txt` | `C2PATextManifestWrapper` (variation selectors) at the end, with deterministic padding | `c2pa.hash.data` |
-| WebVTT | `vtt` | `NOTE` comment with the `BEGIN`/`END C2PA MANIFEST` block, right after the `WEBVTT` header | `c2pa.hash.data` |
+| WebVTT | `vtt` | `NOTE` comment with the `BEGIN`/`END C2PA MANIFEST` block, right after the `WEBVTT` header (exclusion per c2pa-org/specs-core#2664) | `c2pa.hash.data` |
 | TTML | `ttml` | Base64 in `/tt:tt/tt:head/tt:metadata/c2pa:manifest`, `xmlns:c2pa` on the root | `c2pa.hash.data` |
 
 ### Good
@@ -48,6 +48,8 @@ Each format has the same six files:
 Each bad file fails for one reason only.
 
 c2pa-rs writes plain text, structured text and TTML behind its `unstable_plain_text`, `unstable_structured_text` and `unstable_ttml` features; TTML with contentauth/c2pa-rs#2963.
+
+The WebVTT files follow c2pa-org/specs-core#2664 rather than the published 2.5 text: the exclusion range covers only the `BEGIN` delimiter through the `END` delimiter, and the `NOTE ` prefix and line terminators are hashed. They are signed by c2pa-rs `mrappard/c2pa-rs-text-support:integration/plugfest-formats` (0.93.0-dev).
 
 XML is not included: the structured-text delimiters contain `--`, which XML 1.0 forbids in a comment (c2pa-org/specs-core#2590).
 

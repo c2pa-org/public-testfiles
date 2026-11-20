@@ -51,7 +51,8 @@ They are signed by c2pa-rs (0.92.0-dev) with ES256 and no time-stamp, using the 
 | WARC | contentauth/c2pa-rs#2964 | `unstable_warc` |
 | Ogg Vorbis | `mrappard/c2pa-rs-text-support:feat/ogg-vorbis`, on contentauth/c2pa-rs#2768 | `unstable_ogg` |
 | BlockFact | `mrappard/c2pa-rs-text-support:feat/blockfact` | `unstable_blockfact` |
-| MIDI, plain text, WebVTT | `integration/all-prs` | `unstable_midi`, `unstable_plain_text`, `unstable_structured_text` |
+| MIDI, plain text | `integration/all-prs` | `unstable_midi`, `unstable_plain_text` |
+| WebVTT | `mrappard/c2pa-rs-text-support:integration/plugfest-formats`, following c2pa-org/specs-core#2664 | `unstable_structured_text` |
 
 Two of these formats have other implementations under review in c2pa-rs: Ogg in contentauth/c2pa-rs#2073 and BlockFact in contentauth/c2pa-rs#2179. These test files follow the 2.5 text, not one implementation. For example, the Ogg box hash has one box per logical bitstream.
 

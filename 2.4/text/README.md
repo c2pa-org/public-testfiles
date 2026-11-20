@@ -73,7 +73,9 @@ Each format has the same six files:
 
 | Format | Folder | Embedding (2.4) | Hard binding |
 | ------ | ------ | --------------- | ------------ |
-| Markdown | `md` | `BEGIN`/`END C2PA MANIFEST` block in the front matter, `data:` URI | `c2pa.hash.data` |
+| Markdown | `md` | `BEGIN`/`END C2PA MANIFEST` block as a `#` comment line, first in the front matter, `data:` URI | `c2pa.hash.data` |
+
+The Markdown files follow c2pa-org/specs-core#2664 rather than the published 2.4 text. The block is a `#` comment line, so the YAML front matter stays parseable, and the exclusion range covers only the `BEGIN` delimiter through the `END` delimiter. The comment prefix and line terminators are hashed. They are signed by c2pa-rs `mrappard/c2pa-rs-text-support:integration/plugfest-formats` (0.93.0-dev).
 
 ### Good
 

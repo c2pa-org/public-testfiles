@@ -374,11 +374,13 @@ def check_structured(data, ext):
         need(data[e : e + 2] == b"\n\n", "block is not separated from the next block by a blank line")
         rules = ["NOTE comment block immediately after the WEBVTT header, separated by blank lines"]
     elif ext == "md":
+        # specs-core#2664: in YAML front matter the block is a `#` comment line, first in the
+        # front matter, so the front matter stays valid YAML.
         need(data.startswith(b"---\n"), "no front matter")
         fm_end = data.index(b"\n---\n", 3)
         need(b > 0 and e <= fm_end, "manifest block is not inside the front matter")
-        need(data[b - 1 : b] == b"\n" and data[e : e + 1] == b"\n", "delimiters are not on their own lines")
-        rules = ["manifest block inside the front matter, delimiters on their own lines"]
+        need(data[:b] == b"---\n# " and data[e : e + 1] == b"\n", "block is not a # comment on the first front matter line")
+        rules = ["manifest block a # comment line, first in the front matter"]
     else:
         need(lines[0].startswith(b"<?xml"), "first line is not an XML declaration")
         last = [l for l in lines if l.strip()][-1]
@@ -388,11 +390,10 @@ def check_structured(data, ext):
     need(ref.startswith(b"data:application/c2pa;base64,"), "manifest reference is not a data: URI")
     need(is_store(base64.b64decode(ref.split(b",", 1)[1])), "data: URI is not a Manifest Store")
     rules.append("data:application/c2pa;base64 reference")
-    # The exclusion covers "the entire manifest block": the delimiters and what lies between.
-    if ext == "vtt":
-        block = (b - 5, e - b + 5 + 1)  # the NOTE line through its line terminator
-    elif ext == "md":
-        block = (b, e - b + 1)  # through the line terminator
+    # specs-core#2664: the exclusion covers only the BEGIN delimiter through the END delimiter;
+    # comment syntax and line terminators are hashed. XML files still follow the published text.
+    if ext in ("vtt", "md"):
+        block = (b, e - b)
     else:
         line_start = data.rindex(b"\n", 0, b) + 1
         block = (line_start, len(data) - line_start)
@@ -728,6 +729,11 @@ FAMILIES = {
 }
 
 
+def report_b64(value):
+    """A Base64 byte string from a report; newer c2pa-rs writes it as `b64'...'`."""
+    return value[4:-1] if value.startswith("b64'") and value.endswith("'") else value
+
+
 def data_hash_ok(data, assertion):
     excl = sorted((e["start"], e["length"]) for e in assertion.get("exclusions", []))
     h, pos = hashlib.new(assertion.get("alg", "sha256")), 0
@@ -735,7 +741,7 @@ def data_hash_ok(data, assertion):
         h.update(data[pos:start])
         pos = start + length
     h.update(data[pos:])
-    return base64.b64encode(h.digest()).decode() == assertion["hash"], excl
+    return base64.b64encode(h.digest()).decode() == report_b64(assertion["hash"]), excl
 
 
 def collection_ok(path, assertion):
