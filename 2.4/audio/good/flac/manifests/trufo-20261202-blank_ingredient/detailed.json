@@ -1,0 +1,125 @@
+{
+  "active_manifest": "urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46",
+  "manifests": {
+    "urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46": {
+      "claim": {
+        "instanceID": "xmp.iid:f4252050-ca4f-467a-adae-02e756de0640",
+        "claim_generator_info": {
+          "name": "Trufo Provenance Engine",
+          "version": "2.4.1",
+          "operating_system": "Linux 7.0.0-44-generic",
+          "org.contentauth.c2pa_rs": "0.91.2+trufo",
+          "specVersion": "2.4.0"
+        },
+        "signature": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "zXosaLVAaWgFimqQ71lu4wnI2CPn7x059uLNaf6JLo8="
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.asset-type.v2",
+            "hash": "TdXKWTItTKRS2JSbUiZQ36FCmCDVyJSblmo2mIumMpE="
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "KsKfecoVvY5a5wY0/kNvB201vdiG0p6/TuUuHwLCr6c="
+          }
+        ],
+        "dc:title": "blank_ingredient.flac",
+        "alg": "sha256",
+        "claim_version": 2
+      },
+      "assertion_store": {
+        "c2pa.hash.data": {
+          "exclusions": [
+            {
+              "start": 63,
+              "length": 9645
+            }
+          ],
+          "name": "jumbf manifest",
+          "alg": "sha256",
+          "hash": "TOZVhohJcjvIKJh/jplOAOU1OWXo9mEoOmwCQ5cFHsI=",
+          "pad": "AAAAAAAAAAA="
+        },
+        "c2pa.asset-type.v2": {
+          "dc:format": "audio/flac"
+        },
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.created",
+              "softwareAgent": {
+                "name": "Trufo Provenance Engine",
+                "version": "2.4.1"
+              },
+              "digitalSourceType": "http://c2pa.org/digitalsourcetype/empty"
+            }
+          ],
+          "allActionsIncluded": true
+        }
+      },
+      "signature": {
+        "alg": "es256",
+        "issuer": "Trufo Inc.",
+        "common_name": "Trufo Provenance Service",
+        "time": "2026-12-02T00:04:35+00:00"
+      }
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "timeStamp.validated",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+          "explanation": "timestamp message digest matched: Trufo C2PA TSA (2026)"
+        },
+        {
+          "code": "timeStamp.trusted",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+          "explanation": "timestamp cert trusted: Trufo C2PA TSA (2026)"
+        },
+        {
+          "code": "signingCredential.trusted",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+          "explanation": "signing certificate trusted, found in System trust anchors"
+        },
+        {
+          "code": "claimSignature.insideValidity",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+          "explanation": "claim signature valid"
+        },
+        {
+          "code": "claimSignature.validated",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+          "explanation": "claim signature valid"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.actions.v2",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.asset-type.v2",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.asset-type.v2"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.hash.data",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+        },
+        {
+          "code": "assertion.dataHash.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.hash.data",
+          "explanation": "data hash valid"
+        }
+      ],
+      "informational": [],
+      "failure": []
+    }
+  },
+  "validation_state": "Trusted"
+}
