@@ -10,3 +10,5 @@ Test vectors from the C2PA conformance program, copied from [`asset-rubrics/test
 | `rubrics/unit/` | Positive (`-pos`) and negative (`-neg`) fixtures for single rubric checks, unchanged |
 
 Good and bad follow each crJSON: a file is bad when its active manifest has a failure other than a trust failure, or when no manifest could be located.
+
+The crJSON here is the conformance repository's own, as its tools produced it; it is not regenerated in this repository, so its `jsonGenerator` versions differ from the crJSON in `General/`. Report problems with these files to the [conformance repository](https://github.com/c2pa-org/conformance), and copy the corrected files here once they are fixed there.
