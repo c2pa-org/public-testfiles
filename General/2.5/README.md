@@ -49,12 +49,14 @@ They are signed by c2pa-rs (0.92.0-dev) with ES256 and no time-stamp, using the 
 | JPEG (Exif, MPF) | contentauth/c2pa-rs#2962 | |
 | TTML | contentauth/c2pa-rs#2963 | `unstable_ttml` |
 | WARC | contentauth/c2pa-rs#2964 | `unstable_warc` |
-| Ogg Vorbis | `mrappard/c2pa-rs-text-support:feat/ogg-vorbis`, on contentauth/c2pa-rs#2768 | `unstable_ogg` |
+| Ogg Vorbis | `mrappard/c2pa-rs-text-support:feat/ogg-vorbis` (no pull request yet; stacked on the general box hash changes in contentauth/c2pa-rs#2768, the font pull request) | `unstable_ogg` |
 | BlockFact | `mrappard/c2pa-rs-text-support:feat/blockfact` | `unstable_blockfact` |
 | MIDI, plain text | `integration/all-prs` | `unstable_midi`, `unstable_plain_text` |
 | WebVTT | `mrappard/c2pa-rs-text-support:integration/plugfest-formats`, following c2pa-org/specs-core#2664 | `unstable_structured_text` |
 
 Two of these formats have other implementations under review in c2pa-rs: Ogg in contentauth/c2pa-rs#2073 and BlockFact in contentauth/c2pa-rs#2179. These test files follow the 2.5 text, not one implementation. For example, the Ogg box hash has one box per logical bitstream.
+
+The `.crjson.json` beside each file was generated with `mrappard/c2pa-rs-text-support:integration/plugfest-formats` (b5b98a1d), which combines all the changes above, with every feature in the table turned on.
 
 ## How the files were checked
 
