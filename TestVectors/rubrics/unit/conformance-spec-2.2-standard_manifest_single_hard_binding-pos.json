@@ -1,0 +1,16 @@
+{
+  "manifests": [
+    {
+      "claim.v2": {
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data"
+          }
+        ]
+      },
+      "assertions": {
+        "c2pa.hash.data": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "rubricName": "C2PA Asset Conformance 0.1 Spec 2.2 Rubric",
+  "rubricVersion": "1.0",
+  "true": {
+    "validation": [
+      {
+        "trait": "active_manifest_urn",
+        "reportText": "Active manifest URN uses standard 'urn:c2pa:' prefix (Spec 2.2 §8.1, §10.2.1)"
+      },
+      {
+        "trait": "discouraged_legacy_action_parameters",
+        "reportText": "No discouraged legacy action parameters found in parameters block (Spec 2.2 §18.14.4.1, §18.14.12)"
+      },
+      {
+        "trait": "inception_action_position",
+        "reportText": "Inception action is correctly positioned as the first item in the first created actions assertion (Spec 2.2 §18.14.2)"
+      },
+      {
+        "trait": "ingredient_relationship_values",
+        "reportText": "All ingredient assertions have valid relationship values (Spec 2.2 §18.15.3)"
+      },
+      {
+        "trait": "ingredient_v3_mandatory_validation_results",
+        "reportText": "Ingredient v3 assertions with activeManifest correctly include validationResults (Spec 2.2 §18.15.12.4.3)"
+      },
+      {
+        "trait": "ingredient_v3_no_active_manifest",
+        "reportText": "Ingredient v3 assertions without activeManifest correctly omit validationResults (Spec 2.2 §18.15.12.4.3)"
+      },
+      {
+        "trait": "mandatory_dst_for_created_action",
+        "reportText": "All c2pa.created actions have a digitalSourceType (Spec 2.2 §18.14.2, §18.14.4.5)"
+      },
+      {
+        "trait": "mandatory_dst_for_perceptible_transformations",
+        "reportText": "Every predefined C2PA perceptible transformation action has a digitalSourceType"
+      },
+      {
+        "trait": "no_deprecated_actions",
+        "reportText": "No deprecated actions used (Spec 2.2 §18.14.11, App C.1)"
+      },
+      {
+        "trait": "no_deprecated_assertions",
+        "reportText": "No deprecated standard assertions found (Spec 2.2 §6.3, App C.1)"
+      },
+      {
+        "trait": "no_unrecognized_custom_action_parameters",
+        "reportText": "All custom action parameters conform to entity-specific namespacing (contain a dot '.') (Spec 2.2 §18.14.4.7)"
+      },
+      {
+        "trait": "no_unrecognized_custom_actions",
+        "reportText": "All custom actions conform to entity-specific namespacing (contain a dot '.') (Spec 2.2 §18.14, §18.14.12)"
+      },
+      {
+        "trait": "no_unrecognized_custom_assertions",
+        "reportText": "All custom assertions conform to entity-specific namespacing (contain a dot '.') (Spec 2.2 §6.2.2)"
+      },
+      {
+        "trait": "no_unsupported_actions",
+        "reportText": "All standard actions are supported for this spec version (Spec 2.2 §18.14, §18.14.12)"
+      },
+      {
+        "trait": "no_unsupported_assertions",
+        "reportText": "All standard assertions are supported for this spec version (Spec 2.2 §6.2, §6.2.2, §6.3)"
+      },
+      {
+        "trait": "review_ratings_datasource",
+        "reportText": "No invalid co-occurrence of reviewRatings and human entry dataSource (Spec 2.2 §18.3.3)"
+      },
+      {
+        "trait": "valid_data_present",
+        "reportText": "Validation results are present for integrity analysis"
+      },
+      {
+        "trait": "well_formed_data_present",
+        "reportText": "Validation results are present for structural analysis"
+      },
+      {
+        "trait": "well_formed_success",
+        "reportText": "No structural failures found"
+      }
+    ]
+  },
+  "false": {
+    "validation": [
+      {
+        "trait": "valid_success",
+        "reportText": "Found validation mismatches: assertion.action.ingredientMismatch"
+      }
+    ]
+  },
+  "warning": {
+    "validation": []
+  }
+}

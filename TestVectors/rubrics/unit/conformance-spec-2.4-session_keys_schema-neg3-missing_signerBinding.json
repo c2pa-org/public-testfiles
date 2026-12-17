@@ -1,0 +1,17 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.session-keys": {
+          "keys": [
+            {
+              "key": "k",
+              "minSequenceNumber": 1,
+              "validityPeriod": "P1D"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.cloud-data": {
+          "label": "c2pa.assertions",
+          "size": 1024,
+          "location": {
+            "url": "https://example.com/cloud-data",
+            "alg": "sha256",
+            "hash": "deadbeef"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "com.metadata": {
+          "@context": {
+            "ex": "http://example.com/"
+          },
+          "ex:field": "bad"
+        }
+      }
+    }
+  ]
+}

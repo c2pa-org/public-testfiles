@@ -1,0 +1,16 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.metadata": {
+          "@context": {
+            "dc": "http://purl.org/dc/elements/1.1/",
+            "photoshop": "http://ns.adobe.com/photoshop/1.0/"
+          },
+          "dc:title": "Example",
+          "photoshop:DateCreated": "2026-08-28"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "parentOf",
+          "activeManifest": {
+            "url": "self#jumbf=/c2pa/urn:c2pa:p"
+          },
+          "claimSignature": {
+            "url": "self#jumbf=/c2pa/urn:c2pa:p/c2pa.signature"
+          }
+        }
+      }
+    }
+  ]
+}

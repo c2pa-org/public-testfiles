@@ -1,0 +1,19 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "font.info": {
+          "fullName": "Example Sans Regular",
+          "familyName": "Example Sans",
+          "style": "Regular",
+          "weight": {
+            "class": "Regular",
+            "value": 400
+          },
+          "format": "OpenType",
+          "copyrightNotice": "Copyright 2026 Example Foundry"
+        }
+      }
+    }
+  ]
+}

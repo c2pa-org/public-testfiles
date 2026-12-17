@@ -1,0 +1,37 @@
+{
+  "manifests": [
+    {
+      "claim.v2": {
+        "claim_generator": "Test/1.0",
+        "claim_generator_info": [
+          {
+            "name": "Test"
+          }
+        ]
+      },
+      "assertions": {
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.edited",
+              "parameters": {
+                "relatedAssertions": [
+                  {
+                    "url": "self#jumbf=c2pa.assertions/c2pa.actions"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}

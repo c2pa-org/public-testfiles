@@ -1,0 +1,45 @@
+{
+  "manifests": [
+    {
+      "isUpdateManifest": false,
+      "claim.v2": {
+        "claim_generator": "Test/1.0",
+        "claim_generator_info": [
+          {
+            "name": "Test"
+          }
+        ],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3"
+          }
+        ]
+      },
+      "assertions": {
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.created"
+            },
+            {
+              "action": "c2pa.placed"
+            }
+          ]
+        },
+        "c2pa.ingredient.v3": {
+          "relationship": "componentOf"
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}

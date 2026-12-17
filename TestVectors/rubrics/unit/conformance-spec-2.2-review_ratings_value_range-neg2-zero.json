@@ -1,0 +1,15 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.review-ratings": {
+          "reviewRatings": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

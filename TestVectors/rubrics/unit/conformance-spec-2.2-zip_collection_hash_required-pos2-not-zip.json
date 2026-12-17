@@ -1,0 +1,19 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.asset-type.v2": {
+          "types": [
+            {
+              "type": "c2pa.types.document"
+            }
+          ],
+          "dc:format": "image/jpeg"
+        },
+        "c2pa.hash.data": {
+          "alg": "sha256"
+        }
+      }
+    }
+  ]
+}

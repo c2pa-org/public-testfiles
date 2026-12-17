@@ -1,0 +1,34 @@
+{
+  "manifests": [
+    {
+      "label": "urn:c2pa:update-1",
+      "isUpdateManifest": true,
+      "claim.v2": {
+        "claim_generator": "Test/1.0",
+        "claim_generator_info": [
+          {
+            "name": "Test"
+          }
+        ],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data"
+          }
+        ]
+      },
+      "assertions": {
+        "c2pa.hash.data": {
+          "name": "jumbf manifest",
+          "hash": "abc"
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}

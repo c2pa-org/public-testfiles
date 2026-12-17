@@ -1,0 +1,12 @@
+{
+  "manifests": [
+    {
+      "isUpdateManifest": true,
+      "assertions": {
+        "c2pa.thumbnail.claim": {
+          "format": "image/jpeg"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.cloud-data": {
+          "label": "asset.dat",
+          "size": 1024,
+          "content_type": "invalid-mime",
+          "location": {
+            "url": "https://example.com/asset.dat",
+            "alg": "sha256",
+            "hash": "b64'YWJj'"
+          }
+        }
+      }
+    }
+  ]
+}

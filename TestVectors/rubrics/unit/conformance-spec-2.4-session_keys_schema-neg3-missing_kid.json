@@ -1,0 +1,22 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.session-keys": {
+          "keys": [
+            {
+              "key": {
+                "1": 2,
+                "-1": 1
+              },
+              "createdAt": "2024-01-01T00:00:00Z",
+              "minSequenceNumber": 0,
+              "validityPeriod": 3600,
+              "signerBinding": "abc"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

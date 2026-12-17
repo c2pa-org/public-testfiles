@@ -1,0 +1,62 @@
+{
+  "@context": [
+    "https://json-schema.org/draft/2020-12/schema"
+  ],
+  "jsonGenerator": {
+    "name": "TestGen",
+    "version": "1.0.0"
+  },
+  "manifests": [
+    {
+      "label": "urn:uuid:12345678-1234-1234-1234-123456789012",
+      "claim": {
+        "claim_generator": "TestApp/1.0",
+        "claim_generator_info": [
+          {
+            "name": "TestApp",
+            "version": "1.0.0"
+          }
+        ],
+        "signature": "jumbf:uri:sig",
+        "assertions": [
+          {
+            "url": "jumbf:uri:c2pa.hash.data",
+            "hash": "b64'1234'"
+          }
+        ],
+        "dc:format": "image/jpeg",
+        "instanceID": "uuid:123"
+      },
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "title": "",
+          "format": "image/jpeg",
+          "relationship": "parentOf"
+        }
+      },
+      "signature": {
+        "algorithm": "SHA256withECDSA",
+        "certificateInfo": {
+          "serialNumber": "12345",
+          "issuer": { "CN": "Test Issuer" },
+          "subject": { "CN": "Test Subject" },
+          "validity": {
+            "notBefore": "2024-01-01T00:00:00Z",
+            "notAfter": "2025-01-01T00:00:00Z"
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ],
+        "informational": [],
+        "failure": [],
+        "specVersion": "2.2.0",
+        "validationTime": "2024-01-01T00:00:00Z"
+      }
+    }
+  ]
+}
