@@ -34,7 +34,7 @@ Each bad file fails for one reason only. Each file has a C2PA Tool style report 
 
 ## How the files were made
 
-All source assets are synthesised by [`tools/generator`](../tools/generator) (`build.py --version 2.5`):
+All source assets are synthesised by [`tools/generator`](../../tools/generator) (`build.py --version 2.5`):
 
 * **Pillow:** Exif and MPF JPEGs.
 * **ffmpeg:** Ogg Vorbis (its native, stereo-only Vorbis encoder), and the WAV and MP4 inside `.facta` and `.factv`.
@@ -59,7 +59,7 @@ Two of these formats have other implementations under review in c2pa-rs: Ogg in 
 ## How the files were checked
 
 * **c2pa-rs:** with the test root as trust anchor, every good file is Trusted and every bad file reports only its expected failure.
-* **Against the 2.5 text, without c2pa-rs:** [`tools/generator/check.py --version 2.5`](../tools/generator/check.py) checks each file:
+* **Against the 2.5 text, without c2pa-rs:** [`tools/generator/check.py --version 2.5`](../../tools/generator/check.py) checks each file:
   * **JPEG:** the Exif `APP1` is still first after `SOI`. For MPF, the `APP11` is in the first image and every image still decodes.
   * **PDF:** `Subtype application/c2pa` is on the embedded file stream, with `AFRelationship` `C2PA_Manifest`, the catalog `AF` entry and `EmbeddedFiles`.
   * **MIDI:** one `FF 7F` event with manufacturer `00 43 32`, at delta 0, immediately before End of Track in the designated track.

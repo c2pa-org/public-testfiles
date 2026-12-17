@@ -45,7 +45,7 @@ Each file has a C2PA Tool style report in `manifests/<name>/manifest_store.json`
 
 ## How the files were made
 
-All source assets are synthesised, so the files carry no third-party content: images are drawn with Pillow, audio and video come from ffmpeg's generators, fonts are built with fontTools, and the PDF, ZIP-based documents, Markdown and HTML are written directly by [`tools/generator`](../tools/generator).
+All source assets are synthesised, so the files carry no third-party content: images are drawn with Pillow, audio and video come from ffmpeg's generators, fonts are built with fontTools, and the PDF, ZIP-based documents, Markdown and HTML are written directly by [`tools/generator`](../../tools/generator).
 
 They are signed by c2pa-rs (0.92.0-dev) with ES256 and no time-stamp. HTML and structured text use c2pa-rs's `unstable_html` and `unstable_structured_text` features, and PDF its `pdf` feature.
 
@@ -56,7 +56,7 @@ The signer is the c2pa-rs test certificate (`sdk/tests/fixtures/certs/es256.pub`
 ## How the files were checked
 
 * **c2pa-rs:** with the test root as trust anchor, every good file is Trusted and every bad file reports only its expected failure.
-* **Against the 2.4 text, without c2pa-rs:** [`tools/generator/check.py`](../tools/generator/check.py) parses each container itself and checks the 2.4 placement rules for its format (for example: `APP11` segments contiguous and before `SOS`; `caBX` before `IDAT`; the `C2PA` RIFF chunk last; tag 52545 of type 7 in the last IFD; the `C2PA_GIF` block before the first image; the C2PA `uuid` box after `ftyp` and before `moov` and `mdat`; one top-level `jumb` box in JPEG XL; `AFRelationship` `C2PA_Manifest` in the PDF catalog `AF`; `META-INF/content_credential.c2pa` stored with flags 0; the HTML `script` in `head`; the Markdown block inside the front matter). It also checks that each manifest uses the hard binding 2.4 requires for the format. It recomputes `c2pa.hash.data` from the exclusion ranges, and checks that those ranges cover exactly the embedded block for HTML and Markdown. For ZIP formats it recomputes each file hash and the `zip_central_directory_hash`.
+* **Against the 2.4 text, without c2pa-rs:** [`tools/generator/check.py`](../../tools/generator/check.py) parses each container itself and checks the 2.4 placement rules for its format (for example: `APP11` segments contiguous and before `SOS`; `caBX` before `IDAT`; the `C2PA` RIFF chunk last; tag 52545 of type 7 in the last IFD; the `C2PA_GIF` block before the first image; the C2PA `uuid` box after `ftyp` and before `moov` and `mdat`; one top-level `jumb` box in JPEG XL; `AFRelationship` `C2PA_Manifest` in the PDF catalog `AF`; `META-INF/content_credential.c2pa` stored with flags 0; the HTML `script` in `head`; the Markdown block inside the front matter). It also checks that each manifest uses the hard binding 2.4 requires for the format. It recomputes `c2pa.hash.data` from the exclusion ranges, and checks that those ranges cover exactly the embedded block for HTML and Markdown. For ZIP formats it recomputes each file hash and the `zip_central_directory_hash`.
 * **Readers:** every file opens in an ordinary reader for its format (Pillow, `sips`, `djxl`, ffmpeg, fontTools, pypdf, Python's `zipfile`).
 
 ## Regenerating
