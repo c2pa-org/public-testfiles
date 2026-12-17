@@ -1,0 +1,12 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson/",
+    "extras": "https://c2pa.org/crjson/extras/"
+  },
+  "manifests": [],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  },
+  "extras:readerError": "could not decode assertion c2pa.actions.v2 (version 2, content type application/cbor): invalid type: sequence, expected a string"
+}

@@ -1,0 +1,14 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.assertion.metadata": {
+          "dateTime": "2026-08-28T12:00:00Z",
+          "dataSource": {
+            "type": "signer"
+          }
+        }
+      }
+    }
+  ]
+}

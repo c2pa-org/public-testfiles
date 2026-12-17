@@ -1,0 +1,19 @@
+{
+  "manifests": [
+    {
+      "isUpdateManifest": true,
+      "assertions": {
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.opened"
+            },
+            {
+              "action": "c2pa.published"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.depthmap.GDepth": {
+          "GDepth:Format": "RangeInverse",
+          "GDepth:Near": 0.1,
+          "GDepth:Far": 100.0,
+          "GDepth:Mime": "image/jpeg",
+          "GDepth:Data": "hoOspQQ1"
+        }
+      }
+    }
+  ]
+}

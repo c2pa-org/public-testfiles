@@ -1,0 +1,13 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.repository-receipt": {
+          "repository": {
+            "uri": "abc"
+          }
+        }
+      }
+    }
+  ]
+}

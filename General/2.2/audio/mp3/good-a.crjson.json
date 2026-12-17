@@ -1,0 +1,161 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.hash.data": {
+          "alg": "sha256",
+          "exclusions": [
+            {
+              "length": 6016,
+              "start": 63
+            }
+          ],
+          "hash": "b64'kbaocCviDT72ZMATdi5Hrz+BiQHrktc99j/10MB9zVg='",
+          "pad": "b64'AAAAAAAAAAAAAAAAAA=='"
+        },
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.created",
+              "description": "Created by Google Generative AI.",
+              "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+            },
+            {
+              "action": "c2pa.edited",
+              "description": "Applied imperceptible SynthID watermark.",
+              "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+            }
+          ]
+        }
+      },
+      "claim.v2": {
+        "instanceID": "13f08a28-a5de-9b7c-73f2-4731d57d5da6",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+        "claim_generator_info": {
+          "name": "Google C2PA Core Generator Library",
+          "version": "875320944:876458612"
+        },
+        "alg": "sha256",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'aCJRK8tzlB0JC+7AU+n6ttA6XAirm7RJDKP1WkTQ6Lk='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'/WO/DmSs879q2cNNKjqKM+zJ/JRNGzTSfATIW6JubII='"
+          }
+        ],
+        "gathered_assertions": []
+      },
+      "signature": {
+        "algorithm": "es256",
+        "certificateInfo": {
+          "serialNumber": "9eaf156281a94902165b48ff58a96d24981ece",
+          "issuer": {
+            "C": "US",
+            "O": "Google LLC",
+            "CN": "Google C2PA Media Services 1P ICA G3"
+          },
+          "subject": {
+            "C": "US",
+            "O": "Google LLC",
+            "OU": "Google System 60032",
+            "CN": "Google Media Processing Services"
+          },
+          "validity": {
+            "notBefore": "2026-02-17T15:17:12+00:00",
+            "notAfter": "2027-02-12T15:17:11+00:00"
+          }
+        },
+        "timeStampInfo": {
+          "timestamp": "2026-03-04T00:20:43+00:00",
+          "certificateInfo": {
+            "serialNumber": "6c26eeedd09cdcec7670d543e6da504e3a9c5e",
+            "issuer": {
+              "C": "US",
+              "O": "Google LLC",
+              "CN": "Google C2PA Core Time-Stamping ICA G3"
+            },
+            "subject": {
+              "C": "US",
+              "O": "Google LLC",
+              "CN": "Google Core Time Stamping Authority T12"
+            },
+            "validity": {
+              "notBefore": "2025-09-08T13:49:00+00:00",
+              "notAfter": "2031-09-09T01:48:59+00:00"
+            }
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "timeStamp.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "timestamp message digest matched: Google Core Time Stamping Authority T12"
+          },
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.assertions/c2pa.actions.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.assertions/c2pa.hash.data",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+          },
+          {
+            "code": "assertion.dataHash.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.assertions/c2pa.hash.data",
+            "explanation": "data hash valid"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          },
+          {
+            "code": "timeStamp.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "timestamp cert untrusted: Google Core Time Stamping Authority T12"
+          }
+        ],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eabb8460-6e4e-9b9b-ee7d-4c5e592c2a09/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:54.449412+00:00"
+      }
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.thumbnail.claim": {
+          "thumbnailType": 0,
+          "mimeType": "application/octet-stream"
+        },
+        "c2pa.font.info": {
+          "copyrightHolder": null,
+          "copyrightNotice": "Copyright © 2005-2023 Monotype Imaging Inc. All rights reserved.",
+          "copyrightYears": null,
+          "designFoundry": "Monotype Imaging Inc.",
+          "designFoundryUrl": "http://www.monotype.com",
+          "designers": [
+            {
+              "contribution": null,
+              "endDate": null,
+              "foundry": null,
+              "name": "Steve Matteson",
+              "startDate": null,
+              "url": null
+            }
+          ],
+          "familyName": "Monotype Sans",
+          "format": "OpenType",
+          "fullName": "Monotype Sans",
+          "identifier": "Monotype Imaging Inc.:Monotype Sans:2023",
+          "postScriptName": "MonotypeSans",
+          "releaseDate": null,
+          "sourceFoundry": null,
+          "sourceFoundryUrl": "http://www.monotype.com",
+          "style": "Regular",
+          "version": "1.0.0",
+          "versionUrl": null,
+          "weight": {
+            "class": "Normal",
+            "value": 400
+          }
+        },
+        "c2pa.hash.boxes": {
+          "boxes": [
+            {
+              "alg": "sha256",
+              "hash": "b64'YZLmuohJ3bRGwdnXBJiMU3/3/yEljeQBamLvOeEoZDU='",
+              "names": [
+                "hea0"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'L26/Lfempk13vtAirY03ddHxguvJeANTVQUmm1td01c='",
+              "names": [
+                "hea2"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'WJI1AGLIB0yCglP3ehR0nzbXZb7MBu0Pmv6746KldfQ='",
+              "names": [
+                "hhea"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'SumMjeXrdaEBaOG7ZKa7ZQb3XHKfjr7RLedauCStwqs='",
+              "names": [
+                "maxp"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'U80ZUnbAINN5UuNhoGKAXY0HBh9NIE1A+FsFr2uFrBQ='",
+              "names": [
+                "OS/2"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'WanWilWAao/e5U4NfJSCpZldGifB6zwRNnTNrh3xqjA='",
+              "names": [
+                "hmtx"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'EXXuhaKcevkrLShPHSpQVc0GG9Ln0SEU4qUEbebIg+Q='",
+              "names": [
+                "cmap"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'K4ETRfUFfFCc52a1J44axa78IHi4rQ9NEGhkhGknSOc='",
+              "names": [
+                "fpgm"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'Y9GkJ9hmj/R0xvVTBKLbJnwRWh8aPcxYxl+M/20Gc9Y='",
+              "names": [
+                "prep"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'Mt648EoxVXX72RTmmYZDImjYmxnL4ycg3xN/WFjTD7s='",
+              "names": [
+                "cvt "
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'x898qZcEIGGk03oQ1J2ShJJBZ5A1WC7t200VAMWK2tk='",
+              "names": [
+                "loca"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'MtP6jq0TPrRzSz/0lE8E17nanhF6cZQZsxQEmwS1Rmg='",
+              "names": [
+                "glyf"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'KHH5HDPGyi/gKJrObpRCuFWE0RM3dYNWwax7aIFNycE='",
+              "names": [
+                "kern"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'//1CzgNedvIQ7cY2ilAFZIDrxkTwaSNgC4HSGysqTQY='",
+              "names": [
+                "name"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'SsA67bT1gGD4jOWqyiY+3quLYQbG2w9ydIu0kmXFy0E='",
+              "names": [
+                "post"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'TKcx+GrVBqwOMgKD3JRhkmNG3jxNkdU56n9mINOCaUA='",
+              "names": [
+                "gasp"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'sPrxZD1m8bSvNJgLoij6bGiH64nh7o8Q9fDcDw2HNrg='",
+              "names": [
+                "GPOS"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "alg": "sha256",
+              "hash": "b64'y7xIdQ3ruFNQk7Per4isf0z/h0JVdqWN4rrHVKzbRhY='",
+              "names": [
+                "DSIG"
+              ],
+              "pad": "b64''"
+            },
+            {
+              "hash": "b64'AA=='",
+              "names": [
+                "C2PA"
+              ],
+              "pad": "b64''"
+            }
+          ]
+        }
+      },
+      "claim": {
+        "instanceID": "xmp:iid:127acaa0-7d20-4e50-86cc-86698895d6b1",
+        "signature": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+        "claim_generator_info": [
+          {
+            "name": "MTI-C2PA-Cloud-Claim-Generator",
+            "version": "0.4.2",
+            "icon": {
+              "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.databoxes/c2pa.data",
+              "alg": "sha256",
+              "hash": "b64'R7A24629IsrRB90sp+1mZVZKpm4RefCE0hHK/rwutRg='"
+            }
+          },
+          {
+            "name": "c2pa-signing-cli",
+            "version": "0.1.0"
+          },
+          {
+            "name": "c2pa-rs",
+            "version": "0.32.5"
+          }
+        ],
+        "alg": "sha256",
+        "dc:title": "MonotypeSans.ttf",
+        "claim_generator": "mti-c2pa-cloud-claim-generator/0.4.2 c2pa-signing-cli/0.1.0 c2pa-rs/0.32.5",
+        "dc:format": "font/otf",
+        "assertions": [
+          {
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.thumbnail.claim",
+            "hash": "b64'VbBB6P/quCNZ/ozFk/Z3g4LQbdMHTAYtq94fd8U9QW8='"
+          },
+          {
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.font.info",
+            "hash": "b64'O1ds4DBl9RhdEJo/EqjYP1py8o01CWn3OspcPaD3a60='"
+          },
+          {
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.hash.boxes",
+            "hash": "b64'I4cybzv3FcXqjz3VWwkqJr4nd0T3ASr5GOeAzelXT9Y='"
+          }
+        ]
+      },
+      "signature": {
+        "algorithm": "es384",
+        "certificateInfo": {
+          "serialNumber": "512de7ff3f9888b36ff59d9df32a09a",
+          "issuer": {
+            "C": "US",
+            "O": "DigiCert Inc",
+            "OU": "www.digicert.com",
+            "CN": "DigiCert Assured ID Client CA G2"
+          },
+          "subject": {
+            "C": "US",
+            "ST": "Massachusetts",
+            "L": "Woburn",
+            "O": "Monotype Imaging Inc.",
+            "CN": "c2pa@monotype.com"
+          },
+          "validity": {
+            "notBefore": "2024-05-15T00:00:00+00:00",
+            "notAfter": "2025-05-08T23:59:59+00:00"
+          }
+        },
+        "timeStampInfo": {
+          "timestamp": "2024-07-12T19:43:32+00:00",
+          "certificateInfo": {
+            "serialNumber": "544aff3949d0839a6bfdb3f5fe56116",
+            "issuer": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA"
+            },
+            "subject": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert Timestamp 2023"
+            },
+            "validity": {
+              "notBefore": "2023-07-14T00:00:00+00:00",
+              "notAfter": "2034-10-13T23:59:59+00:00"
+            }
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "timeStamp.validated",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "timestamp message digest matched: DigiCert Timestamp 2023"
+          },
+          {
+            "code": "timeStamp.trusted",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "legacy timestamp cert trusted: DigiCert Timestamp 2023"
+          },
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.thumbnail.claim",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.thumbnail.claim"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.font.info",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.font.info"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.hash.boxes",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.boxes"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          }
+        ],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          },
+          {
+            "code": "assertion.boxesHash.unknownBox",
+            "url": "self#jumbf=/c2pa/monotype:urn:uuid:7852e921-921d-4f80-bfa4-fe358883e62e/c2pa.assertions/c2pa.hash.boxes",
+            "explanation": "asset hash error: hash verification( assertion.boxesHash.unknownBox )"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:54.209267+00:00"
+      }
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  }
+}

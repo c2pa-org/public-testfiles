@@ -1,0 +1,12 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.thumbnail.claim": {
+          "format": "not-a-mime-type",
+          "content": "base64data"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Test files are byte-exact: signatures and hashes cover their bytes,
+# so git must never convert line endings or otherwise rewrite them.
+* -text

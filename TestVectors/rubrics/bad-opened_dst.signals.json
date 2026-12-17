@@ -1,0 +1,61 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": "image/jpeg",
+      "localInceptions": [
+        {
+          "trait": "inception:signal_fullyGenAIMedia",
+          "reportText": "Contains Fully GenAI Media",
+          "multiple": false
+        },
+        {
+          "trait": "inception:signal_mediaUnknownProvenance",
+          "reportText": "Contains Media of Unknown Provenance",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [
+        {
+          "trait": "transformation:signal_ambiguousActions",
+          "reportText": "Contains ambiguous actions",
+          "multiple": false
+        }
+      ],
+      "ingredients": [
+        {
+          "index": 1,
+          "relationship": "parentOf"
+        }
+      ]
+    },
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": "image/jpeg",
+      "localInceptions": [
+        {
+          "trait": "inception:signal_fullyGenAIMedia",
+          "reportText": "Contains Fully GenAI Media",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": [],
+      "pseudo": true
+    }
+  ]
+}

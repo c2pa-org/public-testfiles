@@ -1,0 +1,17 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.session-keys": {
+          "keys": [
+            {
+              "key": "k",
+              "validityPeriod": "P1D",
+              "signerBinding": "abc"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

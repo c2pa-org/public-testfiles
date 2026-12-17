@@ -1,0 +1,11 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "unnamespaced_custom_assertion": {
+          "value": "bad"
+        }
+      }
+    }
+  ]
+}

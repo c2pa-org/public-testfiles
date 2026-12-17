@@ -1,0 +1,244 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "parentOf",
+          "dc:title": "Legacy master (no prior manifest)",
+          "dc:format": "audio/wav",
+          "instanceID": "xmp:iid:b94b9d12-0db2-4782-a63c-91e928162d48"
+        },
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.opened",
+              "parameters": {
+                "ingredients": [
+                  {
+                    "hash": "b64'50eyH5yHpjp5cAIT4Go5Y/9UHV7ZG94GSWhfqjO1gM0='",
+                    "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+                    "pad": "b64''"
+                  }
+                ]
+              }
+            },
+            {
+              "action": "c2pa.watermarked.bound"
+            }
+          ],
+          "allActionsIncluded": true,
+          "templates": [
+            {
+              "action": "c2pa.opened",
+              "softwareAgent": {
+                "name": "Soundmarque test files",
+                "version": "1.0"
+              }
+            }
+          ]
+        },
+        "cawg.metadata": {
+          "@context": {
+            "dc": "http://purl.org/dc/elements/1.1/"
+          },
+          "dc:title": [
+            "Retroactive provenance: legacy master, no prior manifest"
+          ]
+        },
+        "c2pa.soft-binding": {
+          "alg": "ai.trufo.pawprint.watermark",
+          "blocks": [
+            {
+              "scope": {},
+              "value": "v1.001c1f41c99"
+            }
+          ]
+        },
+        "c2pa.hash.data": {
+          "alg": "sha256",
+          "exclusions": [
+            {
+              "length": 14408,
+              "start": 6010478
+            }
+          ],
+          "hash": "b64'yNdkC7hGcs5+9O+CpNJ86jHVjIe7qBNjWSLPD5WNXHo='",
+          "name": "jumbf manifest",
+          "pad": "b64'AAAAAAAAAAA='"
+        }
+      },
+      "claim.v2": {
+        "instanceID": "xmp:iid:6a69c4e6-de37-4a3d-a3c2-47235792de8e",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+        "claim_generator_info": {
+          "name": "Soundmarque test files, UNTRUSTED signer",
+          "version": "1.0",
+          "specVersion": "2.4",
+          "org.contentauth.c2pa_rs": "0.90.7"
+        },
+        "alg": "sha256",
+        "dc:title": "Retroactive provenance: legacy master, no prior manifest",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'F+rSwpLn5otquYqHRaNvu9aoKzas5YSBNen/oNZF9WM='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/cawg.metadata",
+            "hash": "b64'Ur0iIJJX2KXbcdrMwhQ6LT6/q3GNTv9a8PEJqJgeCPI='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'TOdMKuUy5MFeeYEltIpb7bqmAGLQb+Flq4IXcvb+Pq0='"
+          }
+        ],
+        "gathered_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+            "hash": "b64'50eyH5yHpjp5cAIT4Go5Y/9UHV7ZG94GSWhfqjO1gM0='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.soft-binding",
+            "hash": "b64'QbvnWrEitm0cNAmZ9A6Bj005ZAPqPJTrdJkty29xvbM='"
+          }
+        ]
+      },
+      "signature": {
+        "algorithm": "es256",
+        "certificateInfo": {
+          "serialNumber": "4fd5e5c27c1e688a4d546192caedd5ea078c4f5f",
+          "issuer": {
+            "CN": "Soundmarque Test Files UNTRUSTED Root",
+            "O": "Soundmarque Inc. (test only, not on any trust list)"
+          },
+          "subject": {
+            "CN": "Soundmarque Test Files UNTRUSTED Signer",
+            "O": "Soundmarque Inc. (test only)"
+          },
+          "validity": {
+            "notBefore": "2026-10-30T13:16:06+00:00",
+            "notAfter": "2036-10-27T13:16:06+00:00"
+          }
+        },
+        "timeStampInfo": {
+          "timestamp": "2026-11-02T05:23:22+00:00",
+          "certificateInfo": {
+            "serialNumber": "84fdc334f7e454edbc30f8ff9921835",
+            "issuer": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1"
+            },
+            "subject": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"
+            },
+            "validity": {
+              "notBefore": "2026-08-05T00:00:00+00:00",
+              "notAfter": "2037-11-04T23:59:59+00:00"
+            }
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "timeStamp.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "timestamp message digest matched: DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"
+          },
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.actions.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/cawg.metadata",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/cawg.metadata"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.hash.data",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.ingredient.v3",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.ingredient.v3"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.soft-binding",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.soft-binding"
+          },
+          {
+            "code": "assertion.dataHash.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.hash.data",
+            "explanation": "data hash valid"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          },
+          {
+            "code": "timeStamp.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "timestamp cert untrusted: DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"
+          }
+        ],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:55.031479+00:00"
+      },
+      "ingredientDeltas": [
+        {
+          "ingredientAssertionURI": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.ingredient.v3",
+          "validationDeltas": {
+            "success": [],
+            "informational": [
+              {
+                "code": "ingredient.unknownProvenance",
+                "url": "self#jumbf=/c2pa/urn:c2pa:c44576b9-e9f2-43ea-9954-6b490d44d639/c2pa.assertions/c2pa.ingredient.v3",
+                "explanation": "Legacy master (no prior manifest): ingredient does not have provenance"
+              }
+            ],
+            "failure": []
+          }
+        }
+      ]
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "Google Photos",
+          "O": "Google LLC",
+          "OU": "Google Photos Android"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [],
+      "localTransformations": [
+        {
+          "trait": "transformation:signal_ambiguousActions",
+          "reportText": "Contains ambiguous actions",
+          "multiple": false
+        },
+        {
+          "trait": "transformation:signal_nonEditorial",
+          "reportText": "Contains Non-editorial Transformations",
+          "multiple": false
+        },
+        {
+          "trait": "transformation:signal_perceptibleNonGenAI",
+          "reportText": "Contains Perceptible Non-GenAI Transformations",
+          "multiple": false
+        }
+      ],
+      "ingredients": [
+        {
+          "index": 1,
+          "relationship": "parentOf"
+        }
+      ]
+    },
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "Pixel Camera",
+          "O": "Google LLC"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_capturedMedia",
+          "reportText": "Contains Captured Media",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [
+        {
+          "trait": "transformation:signal_ambiguousActions",
+          "reportText": "Contains ambiguous actions",
+          "multiple": false
+        }
+      ],
+      "ingredients": []
+    }
+  ]
+}

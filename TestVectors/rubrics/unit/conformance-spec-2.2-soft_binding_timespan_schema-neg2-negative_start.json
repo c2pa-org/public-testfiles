@@ -1,0 +1,21 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.soft-binding": {
+          "blocks": [
+            {
+              "scope": {
+                "timespan": {
+                  "start": -1,
+                  "end": 10
+                }
+              },
+              "value": "aGVsbG8="
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

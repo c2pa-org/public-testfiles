@@ -1,0 +1,12 @@
+{
+  "manifests": [
+    {
+      "isUpdateManifest": true,
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "componentOf"
+        }
+      }
+    }
+  ]
+}

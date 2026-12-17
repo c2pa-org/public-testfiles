@@ -1,0 +1,49 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_blankCanvas",
+          "reportText": "Contains Blank Canvas",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": [
+        {
+          "index": 1,
+          "relationship": "parentOf"
+        }
+      ]
+    },
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": "image/jpeg",
+      "localInceptions": [
+        {
+          "trait": "inception:signal_fullyGenAIMedia",
+          "reportText": "Contains Fully GenAI Media",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": []
+    }
+  ]
+}

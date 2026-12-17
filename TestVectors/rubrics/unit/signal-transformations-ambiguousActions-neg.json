@@ -1,0 +1,14 @@
+{
+  "claim.v2": {
+    "created_assertions": [{"url": "self#jumbf=/assertions/c2pa.actions.v2"}]
+  },
+  "assertions": {
+    "c2pa.actions.v2": {
+      "allActionsIncluded": true,
+      "actions": [
+        {"action": "c2pa.created"},
+        {"action": "c2pa.cropped"}
+      ]
+    }
+  }
+}

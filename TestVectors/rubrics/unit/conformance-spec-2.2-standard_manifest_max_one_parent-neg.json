@@ -1,0 +1,14 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "parentOf"
+        },
+        "c2pa.ingredient.v3__1": {
+          "relationship": "parentOf"
+        }
+      }
+    }
+  ]
+}

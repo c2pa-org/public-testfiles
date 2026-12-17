@@ -1,0 +1,42 @@
+{
+  "@context": [
+    "https://json-schema.org/draft/2020-12/schema"
+  ],
+  "jsonGenerator": {
+    "name": "TestGen",
+    "version": "1.0.0"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:12345678-1234-1234-1234-123456789012",
+      "claim.v2": {
+        "instanceID": "urn:uuid:12345678-1234-1234-1234-123456789012",
+        "claim_generator_info": {
+          "name": "Acme C2PA SDK",
+          "version": "2.0"
+        },
+        "signature": "self#jumbf=c2pa.signature",
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'1234'"
+          }
+        ]
+      },
+      "assertions": {},
+      "signature": {
+        "format": "c2pa",
+        "issuer": "Test",
+        "time": "2024-01-01T00:00:00Z",
+        "valForm": "c2pa"
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}
