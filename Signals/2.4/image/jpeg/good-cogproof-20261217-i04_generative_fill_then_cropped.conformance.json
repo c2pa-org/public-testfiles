@@ -1,0 +1,355 @@
+{
+  "rubricName": "C2PA Asset Conformance 0.2 Spec 2.4 Rubric",
+  "rubricVersion": "1.1",
+  "true": {
+    "validation": [
+      {
+        "trait": "action_digital_source_type_valid",
+        "reportText": "All action digitalSourceType values are valid canonical URIs (Spec 2.2 §18.14.4.5 / Spec 2.4 §18.15.4.5)"
+      },
+      {
+        "trait": "action_software_agent_mutual_exclusion",
+        "reportText": "Action items correctly maintain mutual exclusion between softwareAgent and softwareAgentIndex (Spec 2.2 §18.14.4.4 / Spec 2.4 §18.15.4.4)"
+      },
+      {
+        "trait": "action_template_mandatory_action",
+        "reportText": "All action templates specify a mandatory non-empty action field (Spec 2.4 §18.15.6.1, §18.15.12)"
+      },
+      {
+        "trait": "action_templates_schema",
+        "reportText": "All actions in action templates belong to allowed list or use entity reverse-DNS namespacing (Spec 2.4 §18.15.6.1, §18.15.12, §6.2.1)"
+      },
+      {
+        "trait": "action_when_iso8601_format",
+        "reportText": "All action when timestamps conform to ISO 8601 / RFC 3339 date-time format (Spec 2.2 §18.14.4.3)"
+      },
+      {
+        "trait": "actions_software_agent_mandatory_name",
+        "reportText": "All software agents in actions assertion contain mandatory non-empty name (Spec 2.2 §18.14.6.2 / Spec 2.4 §18.15.6.2)"
+      },
+      {
+        "trait": "actions_v2_actions_non_empty",
+        "reportText": "Actions assertion contains a valid non-empty actions array (Spec 2.2 §18.14.12 / Spec 2.4 §18.15.12)"
+      },
+      {
+        "trait": "actions_v2_mandatory_fields",
+        "reportText": "All actions.v2 items satisfy mandatory field requirements (Spec 2.2 §18.14.4.1)"
+      },
+      {
+        "trait": "active_manifest_urn",
+        "reportText": "Active manifest URN uses standard 'urn:c2pa:' prefix (Spec 2.2 §8.1, §10.2.1)"
+      },
+      {
+        "trait": "ai_disclosure_human_oversight_enum",
+        "reportText": "All AI disclosure human oversight levels use valid enumeration values (Spec 2.4 §18.28.3, §18.28.4)"
+      },
+      {
+        "trait": "ai_disclosure_model_type",
+        "reportText": "All c2pa.ai-disclosure assertions contain a valid modelType field (Spec 2.4 §18.28)"
+      },
+      {
+        "trait": "ai_disclosure_scientific_domain_format",
+        "reportText": "All AI disclosure scientific domain entries conform to dot-separated taxonomy format (Spec 2.4 §18.28.2, §18.28.4)"
+      },
+      {
+        "trait": "all_actions_included_opened",
+        "reportText": "allActionsIncluded is correctly set to true for open-and-re-save manifest (Spec 2.4 §18.15.3)"
+      },
+      {
+        "trait": "alternative_content_representation_choice",
+        "reportText": "Alternative content representation assertions have valid choice of parameters (Spec 2.4 §15.10.3.2.7)"
+      },
+      {
+        "trait": "assertion_metadata_allowed_keys",
+        "reportText": "All custom keys in assertion metadata conform to entity-specific reverse-DNS namespacing (Spec 2.4 §18.3.1, §18.3.2, §18.3.3)"
+      },
+      {
+        "trait": "assertion_metadata_datetime_format",
+        "reportText": "Assertion metadata dateTime fields roughly conform to RFC 3339 (Spec 2.2 §18.3.5 / Spec 2.4 §18.3.1)"
+      },
+      {
+        "trait": "asset_reference_mandatory_fields",
+        "reportText": "All asset reference assertions specify valid reference URIs (Spec 2.2 §18.19.2)"
+      },
+      {
+        "trait": "asset_type_mandatory_type",
+        "reportText": "All c2pa.asset-type.v2 assertions contain valid types entries or format (Spec 2.4 §18.21)"
+      },
+      {
+        "trait": "asset_type_v2_types_schema",
+        "reportText": "All asset type entries conform to valid c2pa.types.* or reverse-DNS namespaced format (Spec 2.4 §18.21.1, §18.21.2)"
+      },
+      {
+        "trait": "bmff_hash_mandatory_exclusions",
+        "reportText": "BMFF hash assertions contain valid non-empty exclusions with xpath (Spec 2.2 §18.6.2 / Spec 2.4 §18.6.2)"
+      },
+      {
+        "trait": "box_hash_mandatory_fields",
+        "reportText": "Box hash assertions contain valid non-empty boxes with names and hash (Spec 2.2 §18.7.1, §18.7.4 / Spec 2.4 §18.7.1, §18.7.4)"
+      },
+      {
+        "trait": "c2pa_icon_label_format",
+        "reportText": "All action template icon references point to valid c2pa.icon or c2pa.cloud-data assertions (Spec 2.4 §18.15.6.3)"
+      },
+      {
+        "trait": "c2pa_metadata_fields_allowlist",
+        "reportText": "All c2pa.metadata fields belong to allowed metadata schemas (Spec 2.2 §18.16, Appendix B)"
+      },
+      {
+        "trait": "certificate_status_mandatory_ocsp",
+        "reportText": "Certificate status assertions contain a valid non-empty ocspVals array (Spec 2.2 §18.18.2 / Spec 2.4 §18.19.2)"
+      },
+      {
+        "trait": "claim_created_assertions_mandatory",
+        "reportText": "Claim contains a valid non-empty created_assertions array (Spec 2.2 §10.2.1 / Spec 2.4 §10.2.1)"
+      },
+      {
+        "trait": "claim_generator_info_mandatory_name",
+        "reportText": "All claim_generator_info entries in the active manifest specify a valid name (Spec 2.2 §10.2.1 / Spec 2.4 §10.2.3.2)"
+      },
+      {
+        "trait": "cloud_data_mandatory_fields",
+        "reportText": "All c2pa.cloud-data assertions specify valid label, size, content_type, and location url, alg, and hash fields (Spec 2.2 §18.11)"
+      },
+      {
+        "trait": "discouraged_legacy_action_parameters",
+        "reportText": "No discouraged legacy action parameters found in parameters block (Spec 2.2 §18.14.4.1, §18.14.12)"
+      },
+      {
+        "trait": "environmental_sustainability_at_least_one_metric",
+        "reportText": "Environmental sustainability assertions specify at least one measurement metric (Spec 2.4 §18.26.1)"
+      },
+      {
+        "trait": "environmental_sustainability_values",
+        "reportText": "All environmental sustainability metrics contain valid non-negative values (Spec 2.4 §18.26.1)"
+      },
+      {
+        "trait": "external_reference_mandatory_location",
+        "reportText": "All external reference assertions contain a valid location with url (Spec 2.4 §18.24.1, §15.10.3.2.2)"
+      },
+      {
+        "trait": "font_info_mandatory_fields",
+        "reportText": "All font.info assertions specify mandatory fullName, familyName, style, weight, postScriptName, format, and copyrightNotice properties (Spec 2.2 §18.22.2 / Spec 2.4 §18.23.2)"
+      },
+      {
+        "trait": "forbidden_labels_in_external_references",
+        "reportText": "No external references point to forbidden labels (Spec 2.4 §15.10.3.2.2, §18.24.1)"
+      },
+      {
+        "trait": "gdepth_mandatory_fields",
+        "reportText": "All GDepth depthmap assertions contain mandatory fields (Spec 2.2 §18.21.2)"
+      },
+      {
+        "trait": "inception_action_position",
+        "reportText": "Mandatory c2pa.actions.v2 assertion is in created_assertions with an inception or opened action as its first item (Spec 2.2 §10.2.1, §18.14.2 / Spec 2.4 §10.2.1, §18.15.2)"
+      },
+      {
+        "trait": "ingredient_relationship_values",
+        "reportText": "All ingredient assertions have valid relationship values (Spec 2.2 §18.15.3)"
+      },
+      {
+        "trait": "ingredient_title_and_format_nonempty",
+        "reportText": "All ingredient assertions specify non-empty title and format if present (Spec 2.2 §18.15.4, §18.15.5)"
+      },
+      {
+        "trait": "ingredient_v3_choice",
+        "reportText": "No ingredient v3 assertion contains both activeManifest and digitalSourceType (Spec 2.4 §18.16.12.3)"
+      },
+      {
+        "trait": "ingredient_v3_mandatory_validation_results",
+        "reportText": "Ingredient v3 assertions with activeManifest correctly include validationResults (Spec 2.2 §18.15.12.4.3)"
+      },
+      {
+        "trait": "ingredient_v3_no_active_manifest",
+        "reportText": "Ingredient v3 assertions without activeManifest correctly omit validationResults (Spec 2.2 §18.15.12.4.3)"
+      },
+      {
+        "trait": "ingredient_v3_validation_results_has_active_manifest",
+        "reportText": "All ingredient validationResults specify mandatory activeManifest status codes (Spec 2.2 §18.15.12.4.3 / Spec 2.4 §18.16.12.4.3)"
+      },
+      {
+        "trait": "live_video_segment_schema",
+        "reportText": "All live video segment assertions contain mandatory tracking fields (Spec 2.4 §19.3.2)"
+      },
+      {
+        "trait": "mandatory_all_actions_included",
+        "reportText": "The allActionsIncluded field is populated in all actions assertions"
+      },
+      {
+        "trait": "mandatory_dst_for_created_action",
+        "reportText": "All c2pa.created actions have a digitalSourceType (Spec 2.2 §18.14.2, §18.14.4.5)"
+      },
+      {
+        "trait": "mandatory_spec_version",
+        "reportText": "Found correct 'specVersion' in claim_generator_info matching the expected version"
+      },
+      {
+        "trait": "multi_asset_hash_parts_byte_offsets",
+        "reportText": "Multi-asset hash byte offset locators specify valid positive length and non-negative offsets (Spec 2.2 §15.12.4 / Spec 2.4 §18.9.3)"
+      },
+      {
+        "trait": "multi_asset_hash_parts_schema",
+        "reportText": "Multi-asset hash assertions specify valid parts with location and hashAssertion (Spec 2.2 §18.9.3 / Spec 2.4 §18.9.3)"
+      },
+      {
+        "trait": "multi_asset_hash_single_instance",
+        "reportText": "At most one multi-asset hash assertion is present (Spec 2.2 §18.9, §15.12.4)"
+      },
+      {
+        "trait": "no_box_hash_for_tiff",
+        "reportText": "No deprecated box hash found for TIFF-based assets (Spec 2.4 §18.7.3.3, §15.10.1.2)"
+      },
+      {
+        "trait": "no_deprecated_actions",
+        "reportText": "No deprecated actions used (Spec 2.2 §18.14.11, App C.1)"
+      },
+      {
+        "trait": "no_deprecated_assertions",
+        "reportText": "No deprecated standard assertions found (Spec 2.2 §6.3, App C.1)"
+      },
+      {
+        "trait": "no_deprecated_claim_fields",
+        "reportText": "No deprecated claim fields found (Spec 2.4 §10.2.3.2, §10.2.1)"
+      },
+      {
+        "trait": "no_dst_for_opened_action",
+        "reportText": "No c2pa.opened actions have a digitalSourceType"
+      },
+      {
+        "trait": "no_unrecognized_custom_action_parameters",
+        "reportText": "All custom action parameters conform to entity-specific reverse-DNS namespacing (Spec 2.2 §18.14.4.7, §6.2.1)"
+      },
+      {
+        "trait": "no_unrecognized_custom_actions",
+        "reportText": "All custom actions conform to entity-specific reverse-DNS namespacing (Spec 2.2 §18.14, §18.14.12, §6.2.1)"
+      },
+      {
+        "trait": "no_unrecognized_custom_assertions",
+        "reportText": "All custom assertions conform to entity-specific reverse-DNS namespacing (Spec 2.2 §6.2.2, §18.16.2 / Spec 2.4 §6.2.2, §18.17.2)"
+      },
+      {
+        "trait": "no_unsupported_actions",
+        "reportText": "All standard actions are supported for this spec version (Spec 2.2 §18.14, §18.14.12)"
+      },
+      {
+        "trait": "no_unsupported_assertions",
+        "reportText": "All standard assertions are supported for this spec version (Spec 2.2 §6.2, §6.2.2, §6.3)"
+      },
+      {
+        "trait": "no_url_in_hashes",
+        "reportText": "No deprecated url field found in hash assertions (Spec 2.4 §18.5, §18.6)"
+      },
+      {
+        "trait": "opened_action_ingredient_reference",
+        "reportText": "All c2pa.opened actions have exactly one ingredient reference (Spec 2.4 §15.10.3.2.3, §18.15.4.7)"
+      },
+      {
+        "trait": "placed_ingredient_componentof",
+        "reportText": "All c2pa.placed actions correctly reference ingredients with componentOf relationship (Spec 2.2 §15.10.3.2.2 / Spec 2.4 §15.10.3.2.3)"
+      },
+      {
+        "trait": "redacted_action_uri_format",
+        "reportText": "All redacted action parameters specify valid JUMBF URI references (Spec 2.2 §18.14.4.7, §18.14.12 / Spec 2.4 §18.15.4.7, §18.15.12)"
+      },
+      {
+        "trait": "related_assertions_forbidden_targets",
+        "reportText": "All relatedAssertions parameters reference permitted assertion types (Spec 2.4 §15.10.3.2.3, §18.15.4.8)"
+      },
+      {
+        "trait": "related_assertions_format",
+        "reportText": "relatedAssertions parameters are valid non-empty arrays (Spec 2.4 §18.15.4.7)"
+      },
+      {
+        "trait": "repository_receipt_schema",
+        "reportText": "All repository receipt assertions contain mandatory repository and anchor structures (Spec 2.4 §18.27.1, §18.27.2)"
+      },
+      {
+        "trait": "repository_receipt_update_manifest_only",
+        "reportText": "Repository receipt assertions only appear within update manifests (Spec 2.4 §18.27.1)"
+      },
+      {
+        "trait": "review_ratings_datasource",
+        "reportText": "No invalid co-occurrence of reviewRatings and human entry dataSource (Spec 2.2 §18.3.3)"
+      },
+      {
+        "trait": "review_ratings_value_range",
+        "reportText": "All reviewRatings values fall within valid range [1, 5] (Spec 2.2 §18.3.3)"
+      },
+      {
+        "trait": "roi_mandatory_fields_and_type",
+        "reportText": "All region of interest range objects specify a valid type (Spec 2.2 §18.2.2, §18.2.3)"
+      },
+      {
+        "trait": "session_keys_schema",
+        "reportText": "All session keys contain mandatory key, minSequenceNumber, createdAt, validityPeriod, and signerBinding (Spec 2.4 §18.25.2)"
+      },
+      {
+        "trait": "single_created_or_opened_action",
+        "reportText": "Manifest contains at most one c2pa.created or c2pa.opened action (Spec 2.2 §18.14.3 / Spec 2.4 §18.15.3)"
+      },
+      {
+        "trait": "soft_binding_alg_mandatory",
+        "reportText": "All c2pa.soft-binding assertions specify a valid alg property or inherit alg_soft (Spec 2.2 §18.10.2 / Spec 2.4 §18.10.2)"
+      },
+      {
+        "trait": "soft_binding_blocks_mandatory",
+        "reportText": "Soft binding assertions specify valid non-empty blocks array with scope and value (Spec 2.2 §18.10.2 / Spec 2.4 §18.10.2)"
+      },
+      {
+        "trait": "soft_binding_custom_fields_namespacing",
+        "reportText": "All custom fields in soft binding metadata follow entity-specific reverse-DNS namespacing (Spec 2.4 §18.10.2, §18.10.3.1)"
+      },
+      {
+        "trait": "soft_binding_no_deprecated_fields",
+        "reportText": "No deprecated url or scope.extent fields found in soft-binding assertions (Spec 2.2 §18.10.1 / Spec 2.4 §18.10.1)"
+      },
+      {
+        "trait": "soft_binding_timespan_schema",
+        "reportText": "All soft binding timespans specify valid start and end offsets with end >= start (Spec 2.2 §18.10.2 / Spec 2.4 §18.10.2)"
+      },
+      {
+        "trait": "thumbnail_format_mime_type",
+        "reportText": "All thumbnail assertions specify an allowed image MIME type (Spec 2.2 §18.13.1)"
+      },
+      {
+        "trait": "timestamp_mandatory_tokens",
+        "reportText": "Time-stamp assertions specify a valid non-empty map of manifest URNs to time-stamp tokens (Spec 2.2 §18.17.2 / Spec 2.4 §18.18.2)"
+      },
+      {
+        "trait": "update_manifest_no_hard_binding",
+        "reportText": "Update manifest correctly omits hard-binding hash assertions (Spec 2.2 §9.2 / Spec 2.4 §9.2)"
+      },
+      {
+        "trait": "valid_data_present",
+        "reportText": "Validation results are present for integrity analysis"
+      },
+      {
+        "trait": "valid_success",
+        "reportText": "No validation mismatches found"
+      },
+      {
+        "trait": "watermarked_requires_soft_binding",
+        "reportText": "Watermarked actions are correctly accompanied by a soft-binding assertion (Spec 2.2 §18.14.5, Spec 2.4 §18.15.5, §15.10.3.2.3)"
+      },
+      {
+        "trait": "well_formed_data_present",
+        "reportText": "Validation results are present for structural analysis"
+      },
+      {
+        "trait": "well_formed_success",
+        "reportText": "No structural failures found"
+      }
+    ]
+  },
+  "false": {
+    "validation": [
+      {
+        "trait": "mandatory_dst_for_perceptible_transformations",
+        "reportText": "Found predefined C2PA perceptible transformation actions missing a digitalSourceType: c2pa.cropped"
+      }
+    ]
+  },
+  "warning": {
+    "validation": []
+  }
+}
