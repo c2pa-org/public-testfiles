@@ -1,0 +1,30 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_blankCanvas",
+          "reportText": "Contains Blank Canvas",
+          "multiple": false
+        },
+        {
+          "trait": "inception:signal_mediaUnknownProvenance",
+          "reportText": "Contains Media of Unknown Provenance",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": []
+    }
+  ]
+}

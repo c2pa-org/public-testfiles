@@ -11,10 +11,10 @@ Files are organised as `/GROUP/VERSION/TYPE/`, where TYPE is the media type fold
 | [TestVectors](TestVectors/README.md) | Test vectors from the C2PA conformance program | Required |
 | [General](General/) | Files for specification versions up to 2.5, from products on the conformant list | Required |
 | Experimental | New formats being added, for example a MIDI 2.0 file. Any new format added to the specification should have an example here within 30 days. | Required |
-| Signals | Test files for the Signal Rubrics | Required, plus `.signals.json` |
+| [Signals](Signals/README.md) | Test files for the Signal Rubrics | Required, plus `.signals.json` and `.conformance.json` |
 | [Examples](Examples/README.md) | Files from companies that have passed conformance, to show examples in the wild, under `Examples/<Company>/` | Not required |
 
-Experimental and Signals have no files yet.
+Experimental has no files yet.
 
 ## Naming
 
