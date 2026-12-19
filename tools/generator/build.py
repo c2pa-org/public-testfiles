@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""Regenerate the test files in 2.4 and 2.5.
+"""Regenerate the CogProof test files in General/2.4 and General/2.5.
 
 For each format this script:
   1. synthesises the unsigned source variants (see sources.py)
-  2. signs them with `make_testfile` (c2pa-rs) into the good/ files:
+  2. signs them with `make_testfile` (c2pa-rs) into the good- files:
        C    created asset
        CA   edited asset, with C as its parent ingredient
        CAI  as CA, plus an unsigned component ingredient merged in
-  3. damages copies of CA for the bad/ files:
+  3. damages copies of CA for the bad- files:
        E-dat-CA  content changed after signing (hard-binding hash mismatch)
        E-sig-CA  last byte of the claim signature flipped
        E-uri-CA  one letter of the c2pa.edited description changed (hashed URI mismatch)
   4. writes manifests/<name>/manifest_store.json and detailed.json for each file
+
+Files go in General/<version>/<category>/<folder>/. Only the supplier's own files there
+are replaced; other suppliers share the same folders. The replaced files' .crjson.json
+is deleted, because it describes the old bytes. This script does not write a new one:
+generate it separately before committing.
 
 For sampled audio, E-dat-CA flips one byte of audio in the signed file. For every
 other format it is CA's manifest store, unchanged, embedded in the
@@ -166,21 +171,26 @@ def main():
     def run(*cmd):
         subprocess.run([str(args.signer), *map(str, cmd)], check=True, env=env)
 
-    root = REPO / args.version
+    root = REPO / "General" / args.version
     for category, folder, ext, kind in FORMATS[args.version]:
         if only and folder not in only:
             continue
-        good, bad = root / category / "good" / folder, root / category / "bad" / folder
-        for d in (good, bad):
-            shutil.rmtree(d / "manifests", ignore_errors=True)
-            for old in d.glob(f"{args.supplier}-*.{ext}"):
+        out = root / category / folder
+        out.mkdir(parents=True, exist_ok=True)
+        for prefix in ("good", "bad"):
+            for old in out.glob(f"{prefix}-{args.supplier}-*"):
                 old.unlink()
-            d.mkdir(parents=True, exist_ok=True)
+            for old in (out / "manifests").glob(f"{prefix}-{args.supplier}-*"):
+                shutil.rmtree(old)
 
-        def name(code):
-            return f"{args.supplier}-{args.date}-{code}.{ext}"
+        def good(code):
+            return out / f"good-{args.supplier}-{args.date}-{code}.{ext}"
 
-        c, ca, cai = good / name("C"), good / name("CA"), good / name("CAI")
+        def bad(code):
+            return out / f"bad-{args.supplier}-{args.date}-{code}.{ext}"
+
+        c, ca, cai = good("C"), good("CA"), good("CAI")
+        damaged = dat, sig, uri = bad("E-dat-CA"), bad("E-sig-CA"), bad("E-uri-CA")
         with tempfile.TemporaryDirectory(prefix="c2pa-testfile-") as tmp:
             src = {v: Path(tmp) / f"{v}.{ext}" for v in s.VARIANTS}
             for variant, path in src.items():
@@ -191,15 +201,15 @@ def main():
             run("edit", src["mixed"], c, cai, f"{kind.edited}; {kind.mixed}", src["component"])
 
             if isinstance(kind, s.Audio):
-                (bad / name("E-dat-CA")).write_bytes(flip_audio(ext, bytearray(ca.read_bytes())))
+                dat.write_bytes(flip_audio(ext, bytearray(ca.read_bytes())))
             else:
-                run("embed", ca, src["tampered"], bad / name("E-dat-CA"))
-        run("embed", ca, ca, bad / name("E-sig-CA"), "sig")
-        run("embed", ca, ca, bad / name("E-uri-CA"), "uri", kind.edited)
+                run("embed", ca, src["tampered"], dat)
+        run("embed", ca, ca, sig, "sig")
+        run("embed", ca, ca, uri, "uri", kind.edited)
 
-        for d in (good, bad):
-            for asset in sorted(d.glob(f"{args.supplier}-*.{ext}")):
-                run("read", asset, d / "manifests" / asset.stem)
+        for asset in (c, ca, cai, *damaged):
+            run("read", asset, out / "manifests" / asset.stem)
+            print(f"needs new crJSON: {asset.with_suffix('.crjson.json').relative_to(REPO)}")
 
 
 if __name__ == "__main__":

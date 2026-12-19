@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the 2.4 and 2.5 test files against their version's embedding rules, without c2pa-rs.
+"""Check the General/2.4 and General/2.5 test files against their version's embedding rules, without c2pa-rs.
 
 For each file this parses the container directly and checks where and how the
 C2PA Manifest Store is embedded, against the "Embedding manifests" sections of
@@ -10,7 +10,8 @@ format, and recomputes `c2pa.hash.data` and the per-file hashes of
 
 The active manifest's assertions are read from manifests/<name>/detailed.json,
 which build.py writes. Bad files are expected to fail only their hash or
-signature checks, so the embedding checks run on them too.
+signature checks, so the embedding checks run on them too. Files whose crJSON records
+no manifest store have nothing to check, and are listed as skipped.
 
 Usage: python3 check.py [--version 2.4|2.5] [FOLDER...]
 """
@@ -717,7 +718,7 @@ FAMILIES = {
     "avi": ("data", check_riff), "mp3": ("data", check_id3), "flac": ("data", check_id3),
     "jxl": ("data", check_jxl),
     "m4a": ("bmff", check_bmff), "alac": ("bmff", check_bmff), "mp4": ("bmff", check_bmff),
-    "mov": ("bmff", check_bmff), "heic": ("bmff", check_bmff), "avif": ("bmff", check_bmff),
+    "mov": ("bmff", check_bmff), "heic": ("bmff", check_bmff), "heif": ("bmff", check_bmff), "avif": ("bmff", check_bmff),
     "ttf": ("boxes", check_font), "otf": ("boxes", check_font),
     "pdf": ("data", "pdf"), "html": ("data", check_html), "txt": ("data", check_txt),
     "md": ("data", "structured"), "xml": ("data", "structured"), "vtt": ("data", "structured"),
@@ -788,6 +789,12 @@ def active_assertions(path):
     return doc["manifests"][doc["active_manifest"]]["assertion_store"]
 
 
+def has_store(path):
+    """False if the file's crJSON says that no manifest store could be read from it."""
+    crjson = path.with_suffix(".crjson.json")
+    return not crjson.exists() or bool(json.loads(crjson.read_text())["manifests"])
+
+
 def check_file(path, folder):
     binding, check = FAMILIES[folder]
     data = path.read_bytes()
@@ -841,21 +848,30 @@ def main():
     args = sys.argv[1:]
     if args[:1] == ["--version"]:
         VERSION, args = args[1], args[2:]
-    root = REPO / VERSION
+    root = REPO / "General" / VERSION
     folders = set(args)
-    failures = 0
-    for path in sorted(root.glob("*/*/*/*-*.*")):
+    if not root.is_dir():
+        sys.exit(f"no such folder: {root}")
+    checked = skipped = failures = 0
+    for path in sorted(p for prefix in ("good", "bad") for p in root.glob(f"*/*/{prefix}-*")):
         folder = path.parent.name
-        if folders and folder not in folders:
+        if not path.is_file() or path.name.endswith(".crjson.json") or (folders and folder not in folders):
             continue
+        if not has_store(path):
+            skipped += 1
+            print(f"skip {path.relative_to(root)}: no manifest store in its crJSON")
+            continue
+        checked += 1
         try:
             rules = check_file(path, folder)
             print(f"ok   {path.relative_to(root)}: " + "; ".join(rules))
         except Exception as e:  # noqa: BLE001 - report and continue
             failures += 1
             print(f"FAIL {path.relative_to(root)}: {type(e).__name__ if not isinstance(e, Fail) else ''}{e}")
-    print(f"\n{failures} failure(s)")
-    sys.exit(1 if failures else 0)
+    print(f"\n{checked} checked, {skipped} skipped, {failures} failure(s)")
+    if not checked:
+        print("no test files matched")
+    sys.exit(1 if failures or not checked else 0)
 
 
 if __name__ == "__main__":

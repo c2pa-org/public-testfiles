@@ -13,11 +13,11 @@ Test files for the embeddings that version 2.5 of the C2PA Technical Specificati
 | [Model](model/README.md) | ONNX, SafeTensors |
 | [Data](data/README.md) | Parquet |
 
-Each folder has `<format>/` and `<format>/`.
+Each category folder has one `<format>/` folder per format, holding both the `good-` and `bad-` files.
 
 ## Naming
 
-Files are named `[supplier]-[YYYYMMDD]-[code].[extension]`, with the same codes and the same six files per format as [2.4](../2.4/README.md#naming):
+Files are named `[good|bad]-[supplier]-[YYYYMMDD]-[code].[extension]`, with the same codes and the same six files per format as [2.4](../2.4/README.md#naming):
 
 | File | What it is | Expected result |
 | ---- | ---------- | --------------- |
@@ -96,6 +96,8 @@ cargo build --release
 python3 build.py --version 2.5 --date 20261029
 python3 check.py --version 2.5
 ```
+
+`build.py` deletes the `.crjson.json` of each file it replaces and does not write a new one, so generate the crJSON again before committing.
 
 ## Not included
 

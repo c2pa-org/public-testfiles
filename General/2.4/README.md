@@ -13,11 +13,11 @@ Test files for the embeddings in version 2.4 of the C2PA Technical Specification
 | [Text](text/README.md) | Markdown (structured text, front matter) |
 | [HTML](html/README.md) | HTML |
 
-Each folder has `<format>/` and `<format>/`.
+Each category folder has one `<format>/` folder per format, holding both the `good-` and `bad-` files.
 
 ## Naming
 
-Files are named `[supplier]-[YYYYMMDD]-[code].[extension]`, with the codes used for the [2.2 image test files](../2.2/image/README.md):
+Files are named `[good|bad]-[supplier]-[YYYYMMDD]-[code].[extension]`, with the codes used for the [2.2 image test files](../2.2/image/README.md):
 
 | Code | Meaning |
 | ---- | ------- |
@@ -71,6 +71,8 @@ python3 check.py
 ```
 
 ECDSA signatures are randomised, so a rebuild produces different bytes with the same validation results.
+
+`build.py` deletes the `.crjson.json` of each file it replaces and does not write a new one, so generate the crJSON again before committing.
 
 ## Not included
 
