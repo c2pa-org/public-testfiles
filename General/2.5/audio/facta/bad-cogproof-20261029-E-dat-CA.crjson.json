@@ -1,0 +1,336 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "parentOf",
+          "dc:title": "cogproof-20261029-C.facta",
+          "dc:format": "facta",
+          "validationResults": {
+            "activeManifest": {
+              "success": [
+                {
+                  "code": "signingCredential.trusted",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+                  "explanation": "signing certificate trusted, found in [system_anchors] trust anchors"
+                },
+                {
+                  "code": "claimSignature.insideValidity",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+                  "explanation": "claim signature valid"
+                },
+                {
+                  "code": "claimSignature.validated",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+                  "explanation": "claim signature valid"
+                },
+                {
+                  "code": "assertion.hashedURI.match",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.assertions/c2pa.actions.v2",
+                  "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+                },
+                {
+                  "code": "assertion.hashedURI.match",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.assertions/c2pa.hash.data",
+                  "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+                },
+                {
+                  "code": "assertion.dataHash.match",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.assertions/c2pa.hash.data",
+                  "explanation": "data hash valid"
+                }
+              ],
+              "informational": [
+                {
+                  "code": "signingCredential.ocsp.skipped",
+                  "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+                  "explanation": "OCSP fetching skipped"
+                }
+              ],
+              "failure": []
+            },
+            "specVersion": "2.4.0",
+            "trustListUri": "system_anchors"
+          },
+          "instanceID": "xmp.iid:9de0447b-1055-4ef0-b41f-07e0bfaeca4f",
+          "activeManifest": {
+            "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671",
+            "alg": "sha256",
+            "hash": "b64'e1qOqBwHvlRCv2l/547vFA3wdQfTCLhb46gy0GkIpEk='",
+            "pad": "b64''"
+          },
+          "claimSignature": {
+            "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+            "alg": "sha256",
+            "hash": "b64'uXJL9hbOYZLW3JV3atMl1/2ZZB60GueTnGtG1O8YhIU='",
+            "pad": "b64''"
+          }
+        },
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.opened",
+              "parameters": {
+                "ingredients": [
+                  {
+                    "hash": "b64'pYnIp/G6qMMHdZHOTIhcMOdXWEPZrpDKOM7ny2lzLuI='",
+                    "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+                    "pad": "b64''"
+                  }
+                ]
+              }
+            },
+            {
+              "action": "c2pa.edited",
+              "description": "Reduced the volume by 6 dB"
+            }
+          ]
+        },
+        "c2pa.hash.data": {
+          "alg": "sha256",
+          "exclusions": [
+            {
+              "length": 9074,
+              "start": 264728
+            }
+          ],
+          "hash": "b64'vlhO5/S5427a5JhQ62WIn9QX7Eiz2YbuDkt8YESAB9c='",
+          "name": "jumbf manifest",
+          "pad": "b64'AAAAAAAAAAA='"
+        }
+      },
+      "claim.v2": {
+        "instanceID": "xmp.iid:5257fcbb-7096-42e0-9b75-43a866d1704b",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.signature",
+        "claim_generator_info": {
+          "name": "c2pa-rs test file generator",
+          "version": "0.2.0",
+          "org.contentauth.c2pa_rs": "0.92.0-dev"
+        },
+        "alg": "sha256",
+        "dc:title": "cogproof-20261029-CA.facta",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+            "hash": "b64'pYnIp/G6qMMHdZHOTIhcMOdXWEPZrpDKOM7ny2lzLuI='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'KrwTSkdUtpmkgVGylBvWVYjgzORfGVcYMfGDupFfKkc='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'iW+L2ZFkQGETmsYJs0b84kbnoGFpVLJPgcNqeT0LDuc='"
+          }
+        ],
+        "gathered_assertions": []
+      },
+      "signature": {
+        "algorithm": "es256",
+        "certificateInfo": {
+          "serialNumber": "7024e6247605f1d65f1b477551d4fafcb5ed91e6",
+          "issuer": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Intermediate Root CA",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "Intermediate CA"
+          },
+          "subject": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Signing Cert",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "C2PA Signer"
+          },
+          "validity": {
+            "notBefore": "2022-06-10T18:46:40+00:00",
+            "notAfter": "2030-08-26T18:46:40+00:00"
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.assertions/c2pa.ingredient.v3",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.ingredient.v3"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.assertions/c2pa.actions.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.assertions/c2pa.hash.data",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          }
+        ],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          },
+          {
+            "code": "assertion.dataHash.mismatch",
+            "url": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.assertions/c2pa.hash.data",
+            "explanation": "asset hash error, name: jumbf manifest, error: hash verification( Hashes do not match )"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:56.037968+00:00"
+      },
+      "ingredientDeltas": [
+        {
+          "ingredientAssertionURI": "self#jumbf=/c2pa/urn:c2pa:824fb796-03e9-4f87-a539-18fd7b35e98f/c2pa.assertions/c2pa.ingredient.v3",
+          "validationDeltas": {
+            "success": [
+              {
+                "code": "ingredient.manifest.validated",
+                "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671",
+                "explanation": "ingredient hash matched"
+              }
+            ],
+            "informational": [],
+            "failure": [
+              {
+                "code": "signingCredential.untrusted",
+                "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+                "explanation": "signing certificate untrusted"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.created",
+              "description": "Synthesised test tone",
+              "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia"
+            }
+          ]
+        },
+        "c2pa.hash.data": {
+          "alg": "sha256",
+          "exclusions": [
+            {
+              "length": 3559,
+              "start": 264728
+            }
+          ],
+          "hash": "b64'h/Y1D9NKqjqF6GM+6l7qZX38Y3y8nfgaj96lGKclpUk='",
+          "name": "jumbf manifest",
+          "pad": "b64'AAAAAAAAAAA='"
+        }
+      },
+      "claim.v2": {
+        "instanceID": "xmp.iid:9fec04a1-cb62-4a9d-a301-88ad2984384c",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+        "claim_generator_info": {
+          "name": "c2pa-rs test file generator",
+          "version": "0.2.0",
+          "org.contentauth.c2pa_rs": "0.92.0-dev"
+        },
+        "alg": "sha256",
+        "dc:title": "cogproof-20261029-C.facta",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'kSRilPuCOUBDoTDCduwso6kznGw0sWkntlmUX5xx8qs='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'J/GwDUPXXXM22W51jseq5Mp81AGlR9dNFwI50gzl69w='"
+          }
+        ],
+        "gathered_assertions": []
+      },
+      "signature": {
+        "algorithm": "es256",
+        "certificateInfo": {
+          "serialNumber": "7024e6247605f1d65f1b477551d4fafcb5ed91e6",
+          "issuer": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Intermediate Root CA",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "Intermediate CA"
+          },
+          "subject": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Signing Cert",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "C2PA Signer"
+          },
+          "validity": {
+            "notBefore": "2022-06-10T18:46:40+00:00",
+            "notAfter": "2030-08-26T18:46:40+00:00"
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "ingredient.manifest.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671",
+            "explanation": "ingredient hash matched"
+          }
+        ],
+        "informational": [],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:c5a5ab55-8c65-4d7f-97bd-17409ce85671/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:56.037968+00:00"
+      }
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  }
+}

@@ -1,0 +1,1 @@
+{"@context":["https://json-schema.org/draft/2020-12/schema"],"manifests":[{"label":"urn:uuid:1234","claim":{"claim_generator":"Test App/1","assertions":[]},"assertions":{"c2pa.unknown":{"type":"exif.originalPreservationImage","parameters":{"multiAssetPartIndex":1,"embeddedOriginalPreservationImage":"base64"}}}}] }

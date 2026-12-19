@@ -1,0 +1,57 @@
+{
+  "@context": [
+    "https://json-schema.org/draft/2020-12/schema"
+  ],
+  "jsonGenerator": {
+    "name": "TestGen",
+    "version": "1.0.0"
+  },
+  "manifests": [
+    {
+      "label": "urn:uuid:12345678-1234-1234-1234-123456789012",
+      "claim": {
+        "claim_generator": "TestApp/1.0",
+        "claim_generator_info": [
+          {
+            "name": "TestApp",
+            "version": "1.0.0"
+          }
+        ],
+        "signature": "jumbf:uri:sig",
+        "assertions": [
+          {
+            "url": "jumbf:uri:c2pa.hash.data",
+            "hash": "b64'1234'"
+          }
+        ],
+        "dc:format": "image/jpeg",
+        "instanceID": "uuid:123"
+      },
+      "assertions": {
+        "c2pa.hash.multi-asset": {
+          "parts": [
+            {
+              "location": {
+                "byteOffset": 0,
+                "length": 0
+              }
+            }
+          ]
+        }
+      },
+      "signature": {
+        "format": "c2pa",
+        "issuer": "Test",
+        "time": "2024-01-01T00:00:00Z",
+        "valForm": "c2pa"
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}

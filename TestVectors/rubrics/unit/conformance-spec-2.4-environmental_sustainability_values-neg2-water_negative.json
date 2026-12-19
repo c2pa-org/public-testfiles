@@ -1,0 +1,13 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.environmental-sustainability": {
+          "water_litres": {
+            "value": -10
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.92.0-dev"
+  },
+  "extras:validationResults": {
+    "success": [],
+    "informational": [],
+    "failure": [
+      {
+        "code": "manifest.text.multipleWrappers",
+        "explanation": "the manifest store could not be located"
+      }
+    ],
+    "specVersion": "2.3.0",
+    "validationTime": "2026-10-09T15:20:58.949549800+00:00"
+  }
+}

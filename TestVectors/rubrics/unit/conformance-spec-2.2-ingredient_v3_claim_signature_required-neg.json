@@ -1,0 +1,14 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "componentOf",
+          "activeManifest": {
+            "url": "self#jumbf=/c2pa/urn:c2pa:p"
+          }
+        }
+      }
+    }
+  ]
+}

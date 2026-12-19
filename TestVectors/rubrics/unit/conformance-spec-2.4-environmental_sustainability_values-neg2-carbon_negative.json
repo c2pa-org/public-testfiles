@@ -1,0 +1,13 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.environmental-sustainability": {
+          "carbon_kgco2e": {
+            "value": -5.5
+          }
+        }
+      }
+    }
+  ]
+}

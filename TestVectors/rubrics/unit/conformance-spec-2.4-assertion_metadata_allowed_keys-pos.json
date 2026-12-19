@@ -1,0 +1,13 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "c2pa.assertion.metadata": {
+          "dateTime": "2026-08-28T12:00:00Z",
+          "processStart": "2026-08-28T11:59:00Z",
+          "com.litware.customField": "valid"
+        }
+      }
+    }
+  ]
+}

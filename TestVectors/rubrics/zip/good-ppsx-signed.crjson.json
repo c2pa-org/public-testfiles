@@ -1,0 +1,385 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.ingredient.v3": {
+          "relationship": "parentOf",
+          "dc:format": "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "instanceID": "xmp.iid:89d08689-b29b-4438-b9d0-686db8c55420"
+        },
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.opened",
+              "parameters": {
+                "ingredients": [
+                  {
+                    "hash": "b64'19gxRR455PfwN+wbLr9w8Ha6nC8LOWPPWVflW8qxJ38='",
+                    "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+                    "pad": "b64''"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "c2pa.hash.collection.data": {
+          "alg": "sha256",
+          "uris": {
+            "[Content_Types].xml": {
+              "hash": "b64'vOE7kH71Kd0mvcdft5U2LKSwkZYV/n8N05boGV81bow='",
+              "size": 503,
+              "pad": "b64''"
+            },
+            "_rels/.rels": {
+              "hash": "b64'vzmDmqGWKEDKKct6ZWCC1FQldlCN2Ufu1FPLLLli4u0='",
+              "size": 297,
+              "pad": "b64''"
+            },
+            "docProps/app.xml": {
+              "hash": "b64'bqmD5QaW1LcSJhgGiUfVgxXUBzpyW8bRvH1fFnuiUhU='",
+              "size": 541,
+              "pad": "b64''"
+            },
+            "docProps/core.xml": {
+              "hash": "b64'DteTkwa+TQSpzUnC99FBMr/SVuW7AIOLpYrGOXqaFhM='",
+              "size": 424,
+              "pad": "b64''"
+            },
+            "docProps/thumbnail.jpeg": {
+              "dc:format": "image/jpeg",
+              "hash": "b64'iPl8hrXbW0rb7uPdg5KuB43R1WRm4kgMJQQrMNGgD+8='",
+              "size": 1496,
+              "pad": "b64''"
+            },
+            "ppt/_rels/presentation.xml.rels": {
+              "hash": "b64'MoznOqnKZeEuxPDWQMVTWZDjQV00UTkvOYM0pAxywSM='",
+              "size": 345,
+              "pad": "b64''"
+            },
+            "ppt/presProps.xml": {
+              "hash": "b64'Nj1rdpxuwLYGSoQ6Gwt/pVnpPzQkuJxcwEMrQDyIQ0o='",
+              "size": 371,
+              "pad": "b64''"
+            },
+            "ppt/presentation.xml": {
+              "hash": "b64'ebUN+TQAjmwqLbFOwjy9g9tTh4vbm83Vec2f+JV2TU4='",
+              "size": 621,
+              "pad": "b64''"
+            },
+            "ppt/printerSettings/printerSettings1.bin": {
+              "hash": "b64'ayA29SCg30eMal6AGfS4S6zpQK+P6h/4DRx8FnlVzFA='",
+              "size": 895,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout1.xml.rels": {
+              "hash": "b64'Okiu+tzaGQpqV5FdqGWqh7kNG1EqVfbvRnFbi7nol1w='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout10.xml.rels": {
+              "hash": "b64'5JsftfI1dHJ2apGcb2jItHc2Rjoi0TAbALEShcWEpwU='",
+              "size": 258,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout11.xml.rels": {
+              "hash": "b64'm9xARbHWbG5j2BySTtQWokgEV9x6aJv0vtIM4RJGPXw='",
+              "size": 258,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout2.xml.rels": {
+              "hash": "b64'Po6v/1hPDfBvSIrIZz/TkRUCE8Ci4h2c5otbgJc2Paw='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout3.xml.rels": {
+              "hash": "b64'Bh+PndnLth8jFL7jhd2yzXIJ41a8syMhmU5IjI48Aoo='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout4.xml.rels": {
+              "hash": "b64'bHHD0vqNbhlNd6afWq3aG8wPxw0CRG+X8xFlj7LCtK0='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout5.xml.rels": {
+              "hash": "b64'scf7f+q2XOOYd1yCpP46F+KUoAfwjGj8WvHCMo+FGY4='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout6.xml.rels": {
+              "hash": "b64'gxo3i3UwtYaZStCEs8RdQ4ALKIdYkhd570Hcp1jubeQ='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout7.xml.rels": {
+              "hash": "b64'UZ7Y40SeoMgoF+PW3sS1QlwQLzNOPYhZ2qHPe+QnTVQ='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout8.xml.rels": {
+              "hash": "b64'Jsvm28NT8JGOSPIH0H2buM3jFZGciNxCZ+YRLLybAMY='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/_rels/slideLayout9.xml.rels": {
+              "hash": "b64'OxDy0mNGxr0U22K5NL3YwMxB8gdps3TKwkfaLkTtjvY='",
+              "size": 257,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout1.xml": {
+              "hash": "b64'RRKBZPu/snvk/CwmqOro+0bHDZe1gen6NPCXZIGp6Bk='",
+              "size": 1129,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout10.xml": {
+              "hash": "b64'bJ98G9BOUHKKbQYkJtnvZNPol1U32prHJxe0T7m1tr0='",
+              "size": 973,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout11.xml": {
+              "hash": "b64'Og9MPcNd2Hqfre2+1BVK59WkoLDxo3JWV15Ktmmp2jg='",
+              "size": 1024,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout2.xml": {
+              "hash": "b64'PHojdM68OZO6HU5IiLLaiaLPvf+AdFF+4HKFvxxNHDQ='",
+              "size": 940,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout3.xml": {
+              "hash": "b64'F8nndy6yDkhot9AggwN1e5+5vhrd2l3mU9pYEt03uZY='",
+              "size": 1186,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout4.xml": {
+              "hash": "b64'8jP3HlQ7X2ugVg2ynitoKYDKenPaw4C0UmoGJ6N3JgY='",
+              "size": 1095,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout5.xml": {
+              "hash": "b64'+vmWrcc55HkrahqNLmj6KMLgSlJiY7Tdleu/4Nm3leE='",
+              "size": 1314,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout6.xml": {
+              "hash": "b64'6Yon3dlkQY1uyBQ/DtIQMdYSRF6mIDKuX0X4Mju/tn0='",
+              "size": 849,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout7.xml": {
+              "hash": "b64'b7rA3aCQBWIBdpDJiyXihYFA/K30Jo78PFc6LDsVLHY='",
+              "size": 805,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout8.xml": {
+              "hash": "b64'0T2IS57VQ0lJPqjzDb8bn3mlym1sHdewj4mIrNgk1RI='",
+              "size": 1265,
+              "pad": "b64''"
+            },
+            "ppt/slideLayouts/slideLayout9.xml": {
+              "hash": "b64'/95cHzToT0XMR1ChnzWbVEWSGYkJnjA6Mklm7ontjJc='",
+              "size": 1208,
+              "pad": "b64''"
+            },
+            "ppt/slideMasters/_rels/slideMaster1.xml.rels": {
+              "hash": "b64'7w5xKGToPvBRjaByuLU2XcypTfvTK7ZWAIpjeG4S/l0='",
+              "size": 343,
+              "pad": "b64''"
+            },
+            "ppt/slideMasters/slideMaster1.xml": {
+              "hash": "b64'wW9Vb2FWEveaZpgZCvzFQSiTCAKppMbF6uYBoTLSyd0='",
+              "size": 1837,
+              "pad": "b64''"
+            },
+            "ppt/slides/_rels/slide1.xml.rels": {
+              "hash": "b64'dXQNptnhXJdJcfLCXR/jQLhMDONx2Wyy7QNAz/jitk0='",
+              "size": 245,
+              "pad": "b64''"
+            },
+            "ppt/slides/slide1.xml": {
+              "hash": "b64'nDTiPNYgyAf0BtsILhty0Gop+G79aPm2bwv5566T8no='",
+              "size": 433,
+              "pad": "b64''"
+            },
+            "ppt/tableStyles.xml": {
+              "hash": "b64'+U/vbhgrvVKfoMSrHbgnQzs3mVK975yKrtt6DHnVH2w='",
+              "size": 214,
+              "pad": "b64''"
+            },
+            "ppt/theme/theme1.xml": {
+              "hash": "b64'++SHYhHaSpy2mcCc+MF2oBKMwmQl2xwjT7czBOJSCBo='",
+              "size": 1619,
+              "pad": "b64''"
+            },
+            "ppt/viewProps.xml": {
+              "hash": "b64'QXghjHSKqcHKjY0ewZTQ1QVaFXBbOvYVBB0CcdjMWEQ='",
+              "size": 458,
+              "pad": "b64''"
+            }
+          },
+          "zip_central_directory_hash": "b64'xr9RVrH4mBR4n7skbhPiGe5xlIzWu4S/y/MWzIWJPRo='"
+        }
+      },
+      "claim.v2": {
+        "instanceID": "",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+        "claim_generator_info": {
+          "name": "c2pa-rs testing",
+          "version": "1.0.0",
+          "operating_system": "auto",
+          "org.contentauth.c2pa_rs": "0.92.0-dev"
+        },
+        "alg": "sha256",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+            "hash": "b64'19gxRR455PfwN+wbLr9w8Ha6nC8LOWPPWVflW8qxJ38='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'16fMYrI03KxOUPk61WBSf2gA1S0uWgy7Um7UGsyPQ50='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.collection.data",
+            "hash": "b64'XKqWGcjuaVgxfJejviyp5gQ929sNwCtwPTtYg1KVPjg='"
+          }
+        ],
+        "gathered_assertions": []
+      },
+      "signature": {
+        "algorithm": "ps256",
+        "certificateInfo": {
+          "serialNumber": "7e3e629adccfe7d99710135b5a48056972df8199",
+          "issuer": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Intermediate Root CA",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "Intermediate CA"
+          },
+          "subject": {
+            "C": "US",
+            "ST": "CA",
+            "L": "Somewhere",
+            "O": "C2PA Test Signing Cert",
+            "OU": "FOR TESTING_ONLY",
+            "CN": "C2PA Signer"
+          },
+          "validity": {
+            "notBefore": "2022-06-10T18:46:28+00:00",
+            "notAfter": "2030-08-26T18:46:28+00:00"
+          }
+        },
+        "timeStampInfo": {
+          "timestamp": "2026-10-03T18:20:25+00:00",
+          "certificateInfo": {
+            "serialNumber": "84fdc334f7e454edbc30f8ff9921835",
+            "issuer": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1"
+            },
+            "subject": {
+              "C": "US",
+              "O": "DigiCert, Inc.",
+              "CN": "DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"
+            },
+            "validity": {
+              "notBefore": "2026-08-05T00:00:00+00:00",
+              "notAfter": "2037-11-04T23:59:59+00:00"
+            }
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "timeStamp.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "timestamp message digest matched: DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"
+          },
+          {
+            "code": "timeStamp.trusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "timestamp cert trusted: DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, trust list: https://digicert.com/tsa_root"
+          },
+          {
+            "code": "signingCredential.trusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "signing certificate trusted, found in [https://c2pa-rs/test_cert_trust_list] trust anchors"
+          },
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.ingredient.v3",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.ingredient.v3"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.actions.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.hash.collection.data",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.collection.data"
+          },
+          {
+            "code": "assertion.collectionHash.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.hash.collection.data",
+            "explanation": "collection hash valid"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          }
+        ],
+        "failure": [],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-10-03T18:20:25.534580+00:00"
+      },
+      "ingredientDeltas": [
+        {
+          "ingredientAssertionURI": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.ingredient.v3",
+          "validationDeltas": {
+            "success": [],
+            "informational": [
+              {
+                "code": "ingredient.unknownProvenance",
+                "url": "self#jumbf=/c2pa/urn:c2pa:eb8d5ddc-400a-43bb-a1fb-825874960ced/c2pa.assertions/c2pa.ingredient.v3",
+                "explanation": "no title: ingredient does not have provenance"
+              }
+            ],
+            "failure": []
+          }
+        }
+      ]
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.92.0-dev"
+  }
+}

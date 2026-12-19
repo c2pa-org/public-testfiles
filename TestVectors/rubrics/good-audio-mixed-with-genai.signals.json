@@ -1,0 +1,60 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "Pixel Recorder",
+          "O": "Google LLC",
+          "OU": "Android"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [],
+      "localTransformations": [
+        {
+          "trait": "transformation:signal_ambiguousActions",
+          "reportText": "Contains ambiguous actions",
+          "multiple": false
+        },
+        {
+          "trait": "transformation:signal_perceptibleGenAI",
+          "reportText": "Contains Perceptible GenAI Transformations",
+          "multiple": false
+        }
+      ],
+      "ingredients": [
+        {
+          "index": 1,
+          "relationship": "parentOf"
+        }
+      ]
+    },
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "Pixel Recorder",
+          "O": "Google LLC",
+          "OU": "Android"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_capturedMedia",
+          "reportText": "Contains Captured Media",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [
+        {
+          "trait": "transformation:signal_ambiguousActions",
+          "reportText": "Contains ambiguous actions",
+          "multiple": false
+        }
+      ],
+      "ingredients": []
+    }
+  ]
+}

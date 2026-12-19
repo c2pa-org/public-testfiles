@@ -1,0 +1,17 @@
+{
+  "manifests": [
+    {
+      "assertions": {
+        "com.litware.custom": {
+          "value": "ok"
+        },
+        "com.litware.metadata": {
+          "@context": {
+            "ex": "http://example.com/"
+          },
+          "ex:field": "val"
+        }
+      }
+    }
+  ]
+}

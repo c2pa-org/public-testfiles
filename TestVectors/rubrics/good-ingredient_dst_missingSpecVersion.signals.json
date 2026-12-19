@@ -1,0 +1,50 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "TESTING Google Media Processing Services",
+          "O": "TESTING Google LLC",
+          "OU": "Google System 00000"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_mediaUnknownProvenance",
+          "reportText": "Contains Media of Unknown Provenance",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": [
+        {
+          "index": 1,
+          "relationship": "parentOf"
+        }
+      ]
+    },
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "TESTING Google Media Processing Services",
+          "O": "TESTING Google LLC",
+          "OU": "Google System 00000"
+        }
+      },
+      "dc:format": "application/pdf",
+      "localInceptions": [
+        {
+          "trait": "inception:signal_fullyGenAIMedia",
+          "reportText": "Contains Fully GenAI Media",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": [],
+      "pseudo": true
+    }
+  ]
+}

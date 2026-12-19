@@ -1,0 +1,141 @@
+{
+  "generator": "c2pa-rs-text-support sdk/examples/text_conformance_vectors.rs",
+  "spec": "C2PA 2.4 (HTML §A.7, unstructured text §A.8, structured text §A.9)",
+  "signer": "sdk/tests/fixtures/certs/es256.pub (test certificate, not on a trust list)",
+  "cases": [
+    {
+      "name": "good-txt-valid",
+      "asset": "good-txt-valid.txt",
+      "mediaType": "text/plain",
+      "description": "Signed plain text; wrapper at the end of the text.",
+      "crjson": "good-txt-valid.crjson.json"
+    },
+    {
+      "name": "bad-txt-tampered",
+      "asset": "bad-txt-tampered.txt",
+      "mediaType": "text/plain",
+      "description": "One word changed after signing; the wrapper still matches the exclusion.",
+      "crjson": "bad-txt-tampered.crjson.json"
+    },
+    {
+      "name": "bad-txt-inserted-text",
+      "asset": "bad-txt-inserted-text.txt",
+      "mediaType": "text/plain",
+      "description": "Text inserted after signing moves the wrapper, so the exclusion no longer matches it (assertion.dataHash.malformed).",
+      "crjson": "bad-txt-inserted-text.crjson.json"
+    },
+    {
+      "name": "bad-txt-two-wrappers",
+      "asset": "bad-txt-two-wrappers.txt",
+      "mediaType": "text/plain",
+      "description": "The wrapper is duplicated (manifest.text.multipleWrappers).",
+      "readError": "asset could not be parsed: manifest.text.multipleWrappers",
+      "crjson": "bad-txt-two-wrappers.crjson.json"
+    },
+    {
+      "name": "bad-txt-truncated-wrapper",
+      "asset": "bad-txt-truncated-wrapper.txt",
+      "mediaType": "text/plain",
+      "description": "Partial copy: the wrapper is cut off after its header (manifest.text.corruptedWrapper).",
+      "readError": "asset could not be parsed: manifest.text.corruptedWrapper",
+      "crjson": "bad-txt-truncated-wrapper.crjson.json"
+    },
+    {
+      "name": "good-txt-edited",
+      "asset": "good-txt-edited.txt",
+      "mediaType": "text/plain",
+      "description": "An edit of good-txt-valid: first action c2pa.opened with good-txt-valid as the parentOf ingredient.",
+      "crjson": "good-txt-edited.crjson.json"
+    },
+    {
+      "name": "good-csv-valid",
+      "asset": "good-csv-valid.csv",
+      "mediaType": "text/csv",
+      "description": "Signed CSV using the unstructured text wrapper.",
+      "crjson": "good-csv-valid.crjson.json"
+    },
+    {
+      "name": "good-html-valid",
+      "asset": "good-html-valid.html",
+      "mediaType": "text/html",
+      "description": "Manifest embedded as <script type=\"application/c2pa\"> in the head; one exclusion.",
+      "crjson": "good-html-valid.crjson.json"
+    },
+    {
+      "name": "bad-html-tampered",
+      "asset": "bad-html-tampered.html",
+      "mediaType": "text/html",
+      "description": "Body text changed after signing.",
+      "crjson": "bad-html-tampered.crjson.json"
+    },
+    {
+      "name": "bad-html-two-manifests",
+      "asset": "bad-html-two-manifests.html",
+      "mediaType": "text/html",
+      "description": "A <link rel=\"c2pa-manifest\"> added next to the embedded script (manifest.html.multipleManifests).",
+      "readError": "asset could not be parsed: manifest.html.multipleManifests",
+      "crjson": "bad-html-two-manifests.crjson.json"
+    },
+    {
+      "name": "good-html-linked",
+      "asset": "good-html-linked.html",
+      "mediaType": "text/html",
+      "description": "External manifest referenced with <link rel=\"c2pa-manifest\">; the data hash has no exclusions. Validated from the good-html-linked.c2pa external manifest.",
+      "crjson": "good-html-linked.crjson.json"
+    },
+    {
+      "name": "good-md-valid",
+      "asset": "good-md-valid.md",
+      "mediaType": "text/markdown",
+      "description": "Manifest block in an HTML comment on the first line.",
+      "crjson": "good-md-valid.crjson.json"
+    },
+    {
+      "name": "bad-md-tampered",
+      "asset": "bad-md-tampered.md",
+      "mediaType": "text/markdown",
+      "description": "Body text changed after signing.",
+      "crjson": "bad-md-tampered.crjson.json"
+    },
+    {
+      "name": "bad-md-two-blocks",
+      "asset": "bad-md-two-blocks.md",
+      "mediaType": "text/markdown",
+      "description": "The manifest block line is duplicated (manifest.structuredText.multipleReferences).",
+      "readError": "asset could not be parsed: manifest.structuredText.multipleReferences",
+      "crjson": "bad-md-two-blocks.crjson.json"
+    },
+    {
+      "name": "bad-md-empty-reference",
+      "asset": "bad-md-empty-reference.md",
+      "mediaType": "text/markdown",
+      "description": "Manifest block with nothing between the delimiters (manifest.structuredText.emptyReference).",
+      "readError": "asset could not be parsed: manifest.structuredText.emptyReference",
+      "crjson": "bad-md-empty-reference.crjson.json"
+    },
+    {
+      "name": "bad-md-malformed-reference",
+      "asset": "bad-md-malformed-reference.md",
+      "mediaType": "text/markdown",
+      "description": "Manifest reference that is not a URL or data: URI (manifest.structuredText.malformedReference).",
+      "readError": "asset could not be parsed: manifest.structuredText.malformedReference",
+      "crjson": "bad-md-malformed-reference.crjson.json"
+    },
+    {
+      "name": "bad-md-no-resolution-path",
+      "asset": "bad-md-no-resolution-path.md",
+      "mediaType": "text/markdown",
+      "description": "Manifest reference with a scheme that cannot be resolved (manifest.structuredText.noResolutionPath).",
+      "readError": "asset could not be parsed: manifest.structuredText.noResolutionPath",
+      "crjson": "bad-md-no-resolution-path.crjson.json"
+    },
+    {
+      "name": "bad-md-missing-end-delimiter",
+      "asset": "bad-md-missing-end-delimiter.md",
+      "mediaType": "text/markdown",
+      "description": "Manifest block without its end delimiter (manifest.structuredText.noManifest).",
+      "readError": "asset could not be parsed: manifest.structuredText.noManifest",
+      "crjson": "bad-md-missing-end-delimiter.crjson.json"
+    }
+  ]
+}

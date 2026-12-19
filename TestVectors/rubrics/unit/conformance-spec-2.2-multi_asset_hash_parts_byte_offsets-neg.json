@@ -1,0 +1,36 @@
+{
+  "manifests": [
+    {
+      "claim.v2": {
+        "claim_generator": "Test/1.0",
+        "claim_generator_info": [
+          {
+            "name": "Test"
+          }
+        ]
+      },
+      "assertions": {
+        "c2pa.hash.multi-asset": {
+          "parts": [
+            {
+              "location": {
+                "byteOffset": -1,
+                "length": 0
+              },
+              "hashAssertion": {
+                "url": "self#jumbf=c2pa.assertions/c2pa.hash.data"
+              }
+            }
+          ]
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "validation.success"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson/",
+    "extras": "https://c2pa.org/crjson/extras/"
+  },
+  "manifests": [],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  },
+  "extras:readerError": "invalid JUMBF header"
+}

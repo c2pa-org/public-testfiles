@@ -1,0 +1,25 @@
+{
+  "rubricName": "C2PA Asset Signals Rubric (Local)",
+  "rubricVersion": "1.1",
+  "manifests": [
+    {
+      "assertedBy": {
+        "subject": {
+          "CN": "C2PA Signer",
+          "O": "C2PA Test Signing Cert",
+          "OU": "FOR TESTING_ONLY"
+        }
+      },
+      "dc:format": null,
+      "localInceptions": [
+        {
+          "trait": "inception:signal_compositionMayContainGenAI",
+          "reportText": "Contains Composition which may contain GenAI content",
+          "multiple": false
+        }
+      ],
+      "localTransformations": [],
+      "ingredients": []
+    }
+  ]
+}

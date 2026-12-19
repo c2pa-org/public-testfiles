@@ -1,0 +1,185 @@
+{
+  "@context": {
+    "@vocab": "https://c2pa.org/crjson",
+    "extras": "https://c2pa.org/crjson/extras"
+  },
+  "manifests": [
+    {
+      "label": "urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46",
+      "isUpdateManifest": false,
+      "isCompressedManifest": false,
+      "assertions": {
+        "c2pa.actions.v2": {
+          "actions": [
+            {
+              "action": "c2pa.created",
+              "digitalSourceType": "http://c2pa.org/digitalsourcetype/empty",
+              "softwareAgent": {
+                "name": "Trufo Provenance Engine",
+                "version": "2.4.1"
+              }
+            }
+          ],
+          "allActionsIncluded": true
+        },
+        "c2pa.asset-type.v2": {
+          "dc:format": "audio/flac"
+        },
+        "c2pa.hash.data": {
+          "alg": "sha256",
+          "exclusions": [
+            {
+              "length": 9645,
+              "start": 63
+            }
+          ],
+          "hash": "b64'TOZVhohJcjvIKJh/jplOAOU1OWXo9mEoOmwCQ5cFHsI='",
+          "name": "jumbf manifest",
+          "pad": "b64'AAAAAAAAAAA='"
+        }
+      },
+      "claim.v2": {
+        "instanceID": "xmp.iid:f4252050-ca4f-467a-adae-02e756de0640",
+        "signature": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+        "claim_generator_info": {
+          "name": "Trufo Provenance Engine",
+          "version": "2.4.1",
+          "operating_system": "Linux 7.0.0-44-generic",
+          "specVersion": "2.4.0",
+          "org.contentauth.c2pa_rs": "0.91.2+trufo"
+        },
+        "alg": "sha256",
+        "dc:title": "blank_ingredient.flac",
+        "redacted_assertions": [],
+        "created_assertions": [
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+            "hash": "b64'zXosaLVAaWgFimqQ71lu4wnI2CPn7x059uLNaf6JLo8='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.asset-type.v2",
+            "hash": "b64'TdXKWTItTKRS2JSbUiZQ36FCmCDVyJSblmo2mIumMpE='"
+          },
+          {
+            "url": "self#jumbf=c2pa.assertions/c2pa.hash.data",
+            "hash": "b64'KsKfecoVvY5a5wY0/kNvB201vdiG0p6/TuUuHwLCr6c='"
+          }
+        ],
+        "gathered_assertions": []
+      },
+      "signature": {
+        "algorithm": "es256",
+        "certificateInfo": {
+          "serialNumber": "3ebf8f81d1a4184319c036810da4b43ca2d914a",
+          "issuer": {
+            "C": "US",
+            "ST": "New York",
+            "L": "New York",
+            "O": "Trufo Inc.",
+            "OU": "CA Division",
+            "CN": "Trufo C2PA Claim Signing CA (2025)"
+          },
+          "subject": {
+            "C": "US",
+            "O": "Trufo Inc.",
+            "CN": "Trufo Provenance Service"
+          },
+          "validity": {
+            "notBefore": "2026-10-18T14:38:10+00:00",
+            "notAfter": "2027-10-19T14:38:10+00:00"
+          }
+        },
+        "timeStampInfo": {
+          "timestamp": "2026-12-02T00:04:35+00:00",
+          "certificateInfo": {
+            "serialNumber": "621252fc00925792640da480abac8fe913b8afbb",
+            "issuer": {
+              "C": "US",
+              "ST": "New York",
+              "L": "New York",
+              "O": "Trufo Inc.",
+              "OU": "CA Division",
+              "CN": "Trufo C2PA Timestamping CA (2025)"
+            },
+            "subject": {
+              "C": "US",
+              "ST": "New York",
+              "L": "New York",
+              "O": "Trufo Inc.",
+              "OU": "CA Division",
+              "CN": "Trufo C2PA TSA (2026)"
+            },
+            "validity": {
+              "notBefore": "2026-09-29T07:57:02+00:00",
+              "notAfter": "2036-01-29T07:57:02+00:00"
+            }
+          }
+        }
+      },
+      "validationResults": {
+        "success": [
+          {
+            "code": "timeStamp.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "timestamp message digest matched: Trufo C2PA TSA (2026)"
+          },
+          {
+            "code": "claimSignature.insideValidity",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "claimSignature.validated",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "claim signature valid"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.actions.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.asset-type.v2",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.asset-type.v2"
+          },
+          {
+            "code": "assertion.hashedURI.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.hash.data",
+            "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+          },
+          {
+            "code": "assertion.dataHash.match",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.assertions/c2pa.hash.data",
+            "explanation": "data hash valid"
+          }
+        ],
+        "informational": [
+          {
+            "code": "signingCredential.ocsp.skipped",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "OCSP fetching skipped"
+          },
+          {
+            "code": "timeStamp.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "timestamp cert untrusted: Trufo C2PA TSA (2026)"
+          }
+        ],
+        "failure": [
+          {
+            "code": "signingCredential.untrusted",
+            "url": "self#jumbf=/c2pa/urn:c2pa:e0f75d32-1431-4858-8f1d-ef37eed38b46/c2pa.signature",
+            "explanation": "signing certificate untrusted"
+          }
+        ],
+        "specVersion": "2.3.0",
+        "validationTime": "2026-12-17T13:57:54.947588+00:00"
+      }
+    }
+  ],
+  "jsonGenerator": {
+    "name": "c2pa-rs",
+    "version": "0.93.0-dev"
+  }
+}
